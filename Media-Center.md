@@ -1,0 +1,54 @@
+# Kodi AirPointr Client
+
+In the standard application the client script is running on the same machine as the AirPointr service and the kodi media-player that should be controlled.
+Generally it is possible to to run these three components on seperate machines, but it works best if at least AirPointr service and client are running on a Raspberry Pi.
+
+## Requirements
+
+1. Kodi has to be installed on your Raspberry Pi ([How to install Kodi](http://kodi.wiki/view/HOW-TO:Install_Kodi_on_Raspberry_Pi))
+2. You need a display and a keyboard to configure Kodi
+3. The client needs a python interpreter, which should already be available on your raspi
+4. The client script makes use of the python package python-jsonrpc, which has to be installed first:
+  * Download the appropriate archive here: https://pypi.python.org/pypi/python-jsonrpc/0.8.3
+  * Unpack the archive and push the content to your Raspi and run the command:
+  <pre>python \<path_to_archive_folder>/setup.py install</pre>
+Note: If installation fails you may need to install the python package setuptools, which can be found here: https://pypi.python.org/pypi/setuptools
+->Download the package and follow the installation instructions
+
+## Configurating Kodi
+
+The client script makes use of the webserver service of the Kodi mediaplayer. So this service has to be enabled in order to use the client:
+* Over the Kodi GUI:  Settings → Services → Webserver → Allow control of Kodi via HTTP
+
+As the Kodi AirPointr Client only controls the very basic functions of Kodi, therefore you have to select the media files that should be played with the Kodi GUI and start the player, before the playback control functions of the script can be used.
+
+
+## Get the client running
+
+If AirPointr service, kodi and client are running on the same machine, the client script can be used without alterations.
+* Just start the script with the command: 
+<pre>
+python \<path_to_client_script>/kodi_airpointr_client.py
+</pre>
+When the AirPointr sevice is running, the client registers to the service and gets the Pointer Information over the ethernet loopback interface.
+
+## Gestures and Control Functions
+
+The client provides the basic Kodi control functions volume control and plaback control (play, pause, next track and previous track).
+For the volume control the circle gesture is used. To change the volume just draw circles in the viewfield of the camera with your hand. After the first circle the volume control is activated and further circle movement leads to a volume change. Clockwise movement leads to volume increase and counterclockwise movement to a decrease.
+
+
+The playback functions are controlled with the [wipe gesture](https://github.com/airpointr/RaspberryPi/wiki/Gestures) .
+The control works as shown in the following scheme:
+
+***
+
+Playback state: Pause
+* swipe form left to rigth -> playback command: start playing
+* swipe form right to left -> playback command: start playing previous track
+
+***
+
+Playback state: Play
+* swipe form left to rigth -> playback command: start playing next track
+* swipe form right to left -> playback command: pause playback
