@@ -1,0 +1,57 @@
+# mpd AirPointr Client
+
+The standard application of the client script is when it is running on the same machine as the AirPointr service and the mpd that should be controlled.
+Generally it is possible to to run these three components on seperate machines, but it works best if at least AirPointr service and client are running on a Raspberry Pi.
+
+## Requirements and Groundwork
+
+1. The client needs a python interpreter, which should already be available on your raspi
+2. The client script makes use of the python package [mpd2](https://pypi.python.org/pypi/python-mpd2), which has to be installed first:  
+  * We recommend using the python package managment tool pip, for the installation of the additional package  
+-->Documentation and installation guide: https://pip.pypa.io  
+  * To install mpd with pip just use the command: `pip install python-mpd2`
+
+## Starting the mpd
+
+In the standard configuration, the mpd listens to port 6600 on localhost for control input. The configuration of the script only has to be changed if the client script runs on a different machine.
+As the Airpointr client only controls playback and volume, you have to setup your playlist with a different mpd-client i.e. mpc (music player client).
+
+## Get the client running
+
+If AirPointr service, mpd and client are running on the same raspi, the client script can be used without alterations.
+Just start the script with the command:  
+`python \<path_to_client_script>/mpd_airpointr_client.py`  
+
+When the AirPointr sevice is running, the client registers to the service and gets the Pointer Information over the ethernet loopback interface.
+
+## Gestures and Control Functions
+
+The client provides the basic mpd control functions volume control, play, pause, next track and previous track.
+For the volume control the circle gesture is used. To change the volume just draw circles in the viewfield of the camera with your hand. After the first circle the volume control is activated and further circle movement leads to a volume change. Clockwise movement leads to a volume increase and counterclockwise movement to a decrease.
+
+
+The playback functions are controlled with the swipe gesture (continous handmovement from left to right or from right to left, over the whole camera viewfield).
+The control works as shown in the following scheme:
+
+***
+
+mpd state: Stop, Pause
+* swipe form left to rigth -> playback command: start playing
+* swipe form right to left -> playback command: start playing previous track
+
+
+***
+
+mpd state: Play
+* swipe form left to rigth -> playback command: start playing next track
+* swipe form right to left -> playback command: pause playback
+
+# Rune Audio
+
+With Rune Audio you can turn your Raspberry Pi into a headless network audio player with a shiny and easy to use web interface. With AirPointr you can add gesture control for the basic control functions playback control and volume control.
+
+To get Rune Audio running on your Raspberry Pi, visit [Rune Audio (Quick Start)](http://www.runeaudio.com/documentation/quick-start/quick-start-guide/) and follow the instructions for the installation and configuration.
+
+Once you got a running Rune Audio System, you only have to install AirPointr on the Rune Audio system ([Installation Guide](https://github.com/airpointr/RaspberryPi/wiki/Installation)) and run the mpd AirPointr Client as described above.  
+**Note:** On the Rune Audio System the python interpreter is called with `python2` or `python2.7`
+Rune Audio uses MPD (Music Player Deamon) for playing audio files, so by giving control inputs to mpd we automatically have the control over Rune Audio playback and volume.
