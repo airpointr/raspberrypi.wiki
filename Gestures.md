@@ -23,6 +23,11 @@ The recognition of the wipe gesture is dependent on the selected camera zoomfact
 
 ## 3. Pointer
 The AirPointr service recognizes the position of a moving hand and exports the position coordinates with respect to the viewfield of the camera. These coordinates can be used for any kind of pointer based user interface.  
+
+<p align="center">
+  <img width="500" alt="Pointer" src="http://airpointr.github.io/raspberrypi/wiki/pointer_with_preview.gif"/>
+</p>
+
 These are the data elements that are provided regarding the Pointer:
 
 * **x:** 
@@ -30,9 +35,6 @@ These are the data elements that are provided regarding the Pointer:
 * **active:** 
 * **moving:** 
 
-<p align="center">
-  <img width="500" alt="Pointer" src="http://airpointr.github.io/raspberrypi/wiki/pointer_with_preview.gif"/>
-</p>
 
 ## 4. Smart Circle
 
