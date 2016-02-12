@@ -22,7 +22,14 @@ The wipe gesture is triggered by a continuous horizontal hand movement that cove
 The recognition of the wipe gesture is dependent on the selected camera zoomfactor. With zoomfactor 1 wipes can be triggered in a camera distance from 10cm to about 1 meter. With an increased zoomfactor, wipes can be performed in a greater distance. But due to the reduced viewfield of the camera, you have to take the camera orientation into account.
 
 ## 3. Pointer
-The AirPointr service recognizes the position of a moving hand and exports the position coordinates with respect to the viewfield of the camera. These coordinates can be used for any kind of pointer based user interface. 
+The AirPointr service recognizes the position of a moving hand and exports the position coordinates with respect to the viewfield of the camera. These coordinates can be used for any kind of pointer based user interface.  
+These are the data elements that are provided regarding the Pointer:
+
+* **x:** 
+* **y:** 
+* **active:** 
+* **moving:** 
+
 <p align="center">
   <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/raspberrypi/wiki/pointer_with_preview.gif"/>
 </p>
