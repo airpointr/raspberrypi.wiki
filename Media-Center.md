@@ -8,12 +8,10 @@ Generally it is possible to to run these three components on seperate machines, 
 1. Kodi has to be installed on your Raspberry Pi ([How to install Kodi](http://kodi.wiki/view/HOW-TO:Install_Kodi_on_Raspberry_Pi))
 2. You need a display and a keyboard to configure Kodi
 3. The client needs a python interpreter, which should already be available on your raspi
-4. The client script makes use of the python package python-jsonrpc, which has to be installed first:
-  * Download the appropriate archive here: https://pypi.python.org/pypi/python-jsonrpc/0.8.3
-  * Unpack the archive and push the content to your Raspi and run the command:
-  <pre>python \<path_to_archive_folder>/setup.py install</pre>
-Note: If installation fails you may need to install the python package setuptools, which can be found here: https://pypi.python.org/pypi/setuptools
-->Download the package and follow the installation instructions
+4. The client script makes use of the python package python-jsonrpc, which has to be installed first:  
+  * We recommend using the python package managment tool pip, for the installation of the additional package  
+-->Documentation and installation guide: https://pip.pypa.io  
+  * To install mpd with pip just use the command: `pip install python-jsonrpc`
 
 ## Configurating Kodi
 
