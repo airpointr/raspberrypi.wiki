@@ -33,3 +33,9 @@ These are the data elements that are provided regarding the Pointer:
 <p align="center">
   <img width="500" alt="Virtual Reality" src="http://airpointr.github.io/raspberrypi/wiki/pointer_with_preview.gif"/>
 </p>
+
+## 4. Smart Circle
+
+The smart circle is triggered by a circular hand movement like the normal circle. The smart circle gesture adds the possibility to distinctly select one of four segments by the way the hand quits the circular movement. The segment is selected if you move your hand from the desired segment through the middle of the drawn circle. No selection is made if you quit your movement staying outside the circle.
+
+<<<<<< smart_circle.gif >>>>>>>
