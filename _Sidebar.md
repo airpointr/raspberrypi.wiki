@@ -1,6 +1,8 @@
 <h2><a href="https://github.com/airpointr/raspberrypi/wiki/Home">AirPointr for <br>Raspberry Pi</a></h2>
 * [Requirements](https://github.com/airpointr/raspberrypi/wiki/Requirements)
 * [Installation](https://github.com/airpointr/raspberrypi/wiki/Installation)
+  * [Hardware ID](https://github.com/airpointr/raspberrypi/wiki/HardwareID)
+  * <a href="https://airpointr.com/pi" target="_blank">Get a license</a>
 * [Web Interface] (https://github.com/airpointr/raspberrypi/wiki/web-interface)
 * [Supported Gestures](https://github.com/airpointr/raspberrypi/wiki/Gestures)
 * [API](https://github.com/airpointr/raspberrypi/wiki/API)
