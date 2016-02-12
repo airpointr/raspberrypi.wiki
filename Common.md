@@ -28,7 +28,7 @@ A client is registered to the AirPointr service by sending a udp package directe
 * **success:** \<string\> true/false     // depending on the success of the registration procedure 
 
 ### Websocket
-
+//todo
 
 ## Pointer messages
 
