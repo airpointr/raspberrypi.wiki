@@ -28,7 +28,7 @@ The AirPointr service recognizes the position of a moving hand and exports the p
   <img width="500" alt="Pointer" src="http://airpointr.github.io/raspberrypi/wiki/pointer_with_preview.gif"/>
 </p>
 
-These are the data elements that are provided regarding the Pointer:
+The data elements that are provided regarding the Pointer are:
 
 * **x:** 
 * **y:** 
