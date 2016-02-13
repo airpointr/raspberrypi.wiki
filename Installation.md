@@ -8,6 +8,8 @@ We currently provide a .tar.bz2 for easy installation of AirPointr on your Raspb
 4. <a href="#proper">Check for proper installation</a>
 5. <a href="#service">Enable the service (optional)</a>
 
+The tar unpacks into the /opt directory so everything is in a single place. Nobody likes having files spilled all over the system so we don't do so.
+
 ```bash
 $ cd opt
 $ sudo -s
@@ -17,8 +19,6 @@ $ /opt/airpointr/bin/airpointr --hardware-id
 $ /opt/airpointr/setup.sh
 $ exit
 ```
-
-The tar unpacks into the /opt directory so everything is in a single place. Nobody likes having files spilled all over the system so we don't do so.
 
 After you have successfully installed AirPointr, it is time to start the service and setup AirPointr to your needs.
 
