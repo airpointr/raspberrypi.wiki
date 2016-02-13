@@ -2,6 +2,7 @@
 * [Requirements](https://github.com/airpointr/raspberrypi/wiki/Requirements)
 * [Installation](https://github.com/airpointr/raspberrypi/wiki/Installation)
   * [Hardware ID](https://github.com/airpointr/raspberrypi/wiki/HardwareID)
+  * [Configuration](https://github.com/airpointr/raspberrypi/wiki/Configuration)
   * <a href="https://airpointr.com/pi#get" target="_blank">Buy a license</a>
 * [Web Interface] (https://github.com/airpointr/raspberrypi/wiki/web-interface)
 * [Supported Gestures](https://github.com/airpointr/raspberrypi/wiki/Gestures)
