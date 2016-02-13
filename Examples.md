@@ -1,12 +1,9 @@
 ## Music Player Daemon
 
-[Music Player Daemon](http://www.musicpd.org/) (MPD) is a flexible, powerful, server-side application for playing music. Through plugins and libraries it can play a variety of sound files while being controlled by its network protocol. [The tutorial](https://github.com/airpointr/raspberrypi/wiki/Music-Player) shows how to use AirPointr to control your local MPD.
+[Music Player Daemon](http://www.musicpd.org/) (MPD) is a flexible, powerful, server-side application for playing music. Through plugins and libraries it can play a variety of sound files while being controlled by its network protocol. [The tutorial](https://github.com/airpointr/raspberrypi/wiki/Music-Player) shows how to use AirPointr to control your local MPD. You might take a look at <a href="http://www.runeaudio.com" target="_blank">RuneAudio</a> an open source software that turns your Raspberry Pi into a Hi-Fi music player.
 
 <p align="center">
   <a href="https://github.com/airpointr/raspberrypi/wiki/Music-Player"><img width="500" alt="Rune Audio UI" src="http://airpointr.github.io/raspberrypi/wiki/runeui.jpg"/></a>
-</p>
-<p style="font-size: 50% !important;" align="center">
-<a href="http://www.runeaudio.com" target="_blank">RuneAudio</a> turns your Raspberry Pi into a Hi-Fi music player.
 </p>
 
 ## Kodi (formerly XMBC)
@@ -19,8 +16,7 @@
 
 ## HTML5
 
-AirPointr Raspberry provides 
-
+AirPointr Raspberry provides a WebSocket interface. Therefore AirPointr can easily be integrated into websites without the need of an additional plugin. Modern mobile browser also have WebSocket support. Have a look at [this tutorial](https://github.com/airpointr/raspberrypi/wiki/HTML5-WebSocket) how to integrate AirPointr into your website.
 <p align="center">
   <a href="https://github.com/airpointr/raspberrypi/wiki/HTML5-WebSocket"><img width="500" alt="HTML5 WebSocket" src="http://airpointr.github.io/raspberrypi/wiki/html5.jpg"/></a>
 </p> 
