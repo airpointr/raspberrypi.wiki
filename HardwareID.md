@@ -16,5 +16,6 @@ $
 
 This will give you a hardware ID for your Raspberry Pi which you will need when purchasing a license.
 
-## Copy the hardware ID from the web-interface
+## Using the web-interface
 
+TBD
