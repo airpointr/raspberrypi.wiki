@@ -1,9 +1,25 @@
+## Raspbian Operating System
 
+Please make sure you have an up to date version of the Rasbian operating system.
+
+**Setup a SD card**: If you install from scratch you can use the [tutorial](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) of the Raspberry Pi foundation.
+
+**Update a Rasbian installation**: If you want to update your existing installation follow [this tutorial](https://www.raspberrypi.org/documentation/raspbian/updating.md) of the Raspberry Pi foundation.
+
+## Hardware components
+
+AirPointr Raspberry requires a Raspberry Pi 2 Model B with a Camera Module. 
 
 - [Raspberry Pi 2 Model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
+
+<p align="center">
+  <img width="500" alt="Raspberry Pi 2 Model B" src="http://airpointr.github.io/raspberrypi/wiki/pi2.jpg"/>
+</p>
+
 - [Camera Module](https://www.raspberrypi.org/products/camera-module/) or [NoIR Camera Module](https://www.raspberrypi.org/products/pi-noir-camera/)
-- A USB power supply, Micro SD card and an optional Wifi USB adapter
 
-Update your SD card to the most up to date version.
+<p align="center">
+  <img width="500" alt="Raspberry Pi Camera NOIR" src="http://airpointr.github.io/raspberrypi/wiki/camera.jpg"/>
+</p>
 
-[Installation](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+- A [USB power supply](https://www.raspberrypi.org/products/universal-power-supply/), [Micro SD card](http://thepihut.com/collections/raspberry-pi-sd-cards-and-adapters) and an optional [Wifi USB adapter](https://www.raspberrypi.org/products/usb-wifi-dongle/)
