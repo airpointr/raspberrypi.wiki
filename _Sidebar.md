@@ -7,8 +7,6 @@
 * [Web Interface] (https://github.com/airpointr/raspberrypi/wiki/web-interface)
 * [Supported Gestures](https://github.com/airpointr/raspberrypi/wiki/Gestures)
 * [API](https://github.com/airpointr/raspberrypi/wiki/API)
-  * [Common](https://github.com/airpointr/raspberrypi/wiki/Common)
-  * [Python](https://github.com/airpointr/raspberrypi/wiki/Python)
 * [Examples](https://github.com/airpointr/raspberrypi/wiki/Examples)
   * [Music Player Daemon](https://github.com/airpointr/raspberrypi/wiki/Music-Player)
   * [Media Center (Kodi)](https://github.com/airpointr/raspberrypi/wiki/Media-Center)
