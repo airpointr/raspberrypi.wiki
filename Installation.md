@@ -20,6 +20,11 @@ $ exit
 
 The tar unpacks into the /opt directory so everything is in a single place. Nobody likes having files spilled all over the system so we don't do so.
 
+After you have successfully installed AirPointr, it is time to start the service and setup AirPointr to your needs.
+
+6. <a href="#start">Start AirPointr</a>
+7. <a href="#web">Open the web-interface</a>
+
 <a name="setup" />
 ## Installation into the system
 
@@ -64,7 +69,25 @@ $ sudo systemctl start airpointr.service
 
 We do not provide startup scripts for non-systemd based init systems. Older Raspbian installations you could simply add AirPointr to your inittab.
 
-## Camera setup web frontend
+<a name="start" />
+## Start AirPointr
+
+After you have successfully installed the AirPointr service, it can be started with following command.
+
+```bash
+$ sudo systemctl start airpointr.service
+```
+
+If you did not install the service, you can use the AirPointr script to start.
+
+```bash
+$ /opt/airpointr/bin/airpointr
+```
+
+The <a href="#web">web-interface</a> provides a great way to setup AirPointr.
+
+<a name="web" />
+## Web-interface and gesture preview
 
 AirPointr features a web frontend to allow camera setup and a live-preview of detected gestures.
 
