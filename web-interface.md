@@ -1,4 +1,4 @@
-## Getestete Browser für die Gesture Preview über Websockets 
+## WebSocket compatibility
 
 | Browser           | Version           | Operating System  | Success           |
 |-------------------|-------------------|-------------------|:-----------------:|
