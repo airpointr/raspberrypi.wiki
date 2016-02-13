@@ -8,8 +8,8 @@
 * [Supported Gestures](https://github.com/airpointr/raspberrypi/wiki/Gestures)
 * [API](https://github.com/airpointr/raspberrypi/wiki/API)
 * [Examples](https://github.com/airpointr/raspberrypi/wiki/Examples)
-  * [Music Player Daemon](https://github.com/airpointr/raspberrypi/wiki/Music-Player)
-  * [Media Center (Kodi)](https://github.com/airpointr/raspberrypi/wiki/Media-Center)
+  * [Music Player](https://github.com/airpointr/raspberrypi/wiki/Music-Player)
+  * [Media Center](https://github.com/airpointr/raspberrypi/wiki/Media-Center)
   * [HTML5](https://github.com/airpointr/raspberrypi/wiki/HTML5-Example)
 * <a href="https://airpointr.com/raspberry-eula" target="_blank">License</a>
 * [Releases](https://github.com/airpointr/raspberrypi/wiki/Releases)
