@@ -2,9 +2,9 @@
 
 Please make sure you have an up to date version of the Rasbian operating system.
 
-**Setup a SD card**: If you install from scratch you can use the [tutorial](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) of the Raspberry Pi foundation.
+**Setup a SD card**: If you install from scratch follow [this tutorial](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) provided by the Raspberry Pi foundation.
 
-**Update a Rasbian installation**: If you want to update your existing installation follow [this tutorial](https://www.raspberrypi.org/documentation/raspbian/updating.md) of the Raspberry Pi foundation.
+**Update a Rasbian installation**: If you want to update your existing installation follow [this tutorial](https://www.raspberrypi.org/documentation/raspbian/updating.md) provided by the Raspberry Pi foundation.
 
 ## Hardware components
 
