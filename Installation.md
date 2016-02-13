@@ -22,7 +22,7 @@ The tar unpacks into the /opt directory so everything is in a single place. Nobo
 
 After you have successfully installed AirPointr, it is time to start the service and setup AirPointr to your needs.
 
-6. <a href="#start">Start AirPointr</a>
+6. <a href="#start">Start AirPointr manually</a>
 7. <a href="#web">Open the web-interface</a>
 
 <a name="setup" />
@@ -70,7 +70,7 @@ $ sudo systemctl start airpointr.service
 We do not provide startup scripts for non-systemd based init systems. Older Raspbian installations you could simply add AirPointr to your inittab.
 
 <a name="start" />
-## Start AirPointr
+## Start AirPointr manually
 
 After you have successfully installed the AirPointr service, it can be started with following command.
 
