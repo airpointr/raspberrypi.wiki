@@ -2,6 +2,8 @@
 * <a href="#timedout">Preview timed out</a>
 * <a href="#library">Library not found</a>
 
+***
+
 <a name="preview" />
 ### The browser preview seems to have a low frame-rate
 
