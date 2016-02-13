@@ -1,4 +1,4 @@
-## Force of Pi
+## Force of Pi - Gesture Control for Raspberry Pi
 
 AirPointr uses your Raspberry Pi’s camera module (IR or Color) to provide full-featured touchless input capabilities to your device. Download your free trial below and check out our documentation to find out more about easily integrating AirPointr with any project. Please note that the [free trial](https://github.com/airpointr/raspberrypi/wiki/Releases) provides all functionality but is limited to 30 minutes runtime.
 
