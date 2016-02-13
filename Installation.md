@@ -1,0 +1,86 @@
+We currently provide a .tar.bz2 for easy installation of AirPointr on your Raspberry Pi. The installation is an easy 5 step process:
+
+1. download tarball
+2. unpack
+3. run the setup script
+4. check for proper installation
+5. enable the service (optional)
+
+```bash
+$ cd opt
+$ sudo -s
+$ wget airpointr.com/pi/airpointr.tbz2
+$ tar xvpf airpointr.tbz2
+$ /opt/airpointr/setup.sh
+$ exit
+```
+
+The tar unpacks into the /opt directory so everything is in a single place. Nobody likes having files spilled all over the system so we don't do so.
+
+## Installation into the system
+
+As some files need to go into specific directories outside "/opt", we provide a setup script that does the steps required.
+
+* Installation of a systemd unit file into /etc/systemd/system
+* creation of /etc/airpointr.conf config file (global readonly config)
+* creation and proper chmod of /var/lib/airpointr directory (global read/write config and settings storage)
+* setting a symlink from /usr/local/bin/airpointr to /opt/airpointr/bin/airpointr
+
+All of these steps can be done manually but we recommend that you simply run the provided shell-script "setup.sh".
+
+## Updating from an earlier version
+
+To perform an update of airpointr you simply perform all installation steps again except running the setup.sh script. If an update should require you to run a script in order to make things work, we will tell you so in the download description.
+
+## Starting AirPointr manually and retrieving the Hardware ID
+
+You can now verify your installation success by entering
+
+```bash
+$ /opt/airpointr/bin/airpointr --hardware-id
+This will give you a hardware id for your raspberry pi
+which you will need when purchasing a license.
+Without license AirPointr will run in a demo mode that will cease to
+output any gesture data after 30 minutes of system uptime.
+```
+
+## Enabling AirPointr on system boot
+
+If you are using a systemd based init (Raspbian Jessie, Arch, RuneAudio, ...) you simply type following command to activate AirPointr on startup.
+
+```bash
+$ sudo systemctl enable airpointr.service
+```
+
+To start the service now just type
+
+```bash
+$ sudo systemctl start airpointr.service
+```
+
+We do not provide startup scripts for non-systemd based init systems. Older Raspbian installations you could simply add AirPointr to your inittab.
+
+## Camera setup web frontend
+AirPointr features a web frontend to allow camera setup and preview of what gestures the system detects.
+To reach the config page you simply point your browser to 
+the raspberry pi's IP on port 8080 (if not changed in the config file).
+So if your Pi has 192.168.0.22 you type
+
+http://192.168.0.22:8080
+
+into the address bar.
+
+## Installing your license file
+
+After your license has been sent to you via e-mail you have to install it. Copy the airpointr.lic file to your Raspberry Pi and issue the following command on the console
+
+```bash
+$ sudo /opt/airpointr/bin/airpointr --set-license airpointr.lic
+```
+
+This will install copy the license information to /etc/airpointr.conf. You may delete the .lic file afterwards but
+we highly recommend you keep a copy of it in a safe place.
+
+## Issues you might run into
+
+Please see our [FAQ](https://github.com/airpointr/raspberrypi/wiki/FAQ) for issues related to the installation and the execution of AirPointr Raspberry.
