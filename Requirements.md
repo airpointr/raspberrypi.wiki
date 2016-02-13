@@ -10,7 +10,7 @@ Please make sure you have an up to date version of the Rasbian operating system.
 
 ## Hardware components
 
-AirPointr Raspberry requires a Raspberry Pi 2 Model B with a Camera Module. 
+AirPointr Raspberry requires a Raspberry Pi 2 Model B with a Camera Module. This [How-To-Video](https://www.raspberrypi.org/help/camera-module-setup/) shows how to setup the camera module for the Raspberry Pi. 
 
 - [Raspberry Pi 2 Model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
 
