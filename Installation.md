@@ -23,7 +23,7 @@ $ exit
 After you have successfully installed AirPointr, it is time to start the service and setup AirPointr to your needs.
 
 6. <a href="#start">Start AirPointr manually</a>
-7. <a href="#web">Open the Web-Interface</a>
+7. <a href="#web">Open the web-interface</a>
 
 <a name="setup" />
 ## Installation into the system
