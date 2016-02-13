@@ -1,3 +1,5 @@
+
+<a name="websocket" /a>
 ## WebSocket compatibility
 
 | Browser           | Version           | Operating System  | Success           |
