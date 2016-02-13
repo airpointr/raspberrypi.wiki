@@ -1,3 +1,5 @@
+AirPointr uses your Raspberry Pi’s camera module (IR or Color) to provide full-featured touchless input capabilities to your device.
+
 ## Raspbian Operating System
 
 Please make sure you have an up to date version of the Rasbian operating system.
