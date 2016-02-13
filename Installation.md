@@ -84,7 +84,21 @@ If you did not install the service, you can use the AirPointr script to start.
 $ /opt/airpointr/bin/airpointr
 ```
 
-The <a href="#web">web-interface</a> provides a great way to setup AirPointr.
+The following table shows all available command lines options.
+
+| Option                    | Description                              |
+|---------------------------|------------------------------------------|
+| --verbose                 | Enable verbose log output.               |
+| --syslog                  | Redirect debug/error output to syslog.   |
+| --hardware-id             | Query hardware ID.                       |
+| --set-license <FILE>      | Set license key from <FILE>.             |
+| --show-license            | Show license information.                |
+| --show-open-source-notice | Show open source software notice.        |
+| --reset-password          | Clear web frontend's password.           |
+| -h, --help                | Displays this help.                      |
+| -v, --version             | Displays version information.            |
+
+The next step is to setup the AirPointr Raspberry application using the  <a href="#web">web-interface</a>.
 
 <a name="web" />
 ## Web-interface and gesture preview
