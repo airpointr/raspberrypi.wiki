@@ -12,6 +12,6 @@
   * [Music Player Daemon](https://github.com/airpointr/raspberrypi/wiki/Music-Player)
   * [Media Center (Kodi)](https://github.com/airpointr/raspberrypi/wiki/Media-Center)
   * [HTML5](https://github.com/airpointr/raspberrypi/wiki/HTML5-Example)
-* <a href="https://airpointr.com/raspberry-pi-eula" target="_blank">License</a>
+* <a href="https://airpointr.com/raspberry-eula" target="_blank">License</a>
 * [Releases](https://github.com/airpointr/raspberrypi/wiki/Releases)
 * [FAQ](https://github.com/airpointr/raspberrypi/wiki/FAQ)
