@@ -1,6 +1,4 @@
-# Network Communication
-
-AirPointr runs as a background service. A connection is established through UDP. All messages are formatted as [JSON](http://www.json.org/).
+AirPointr Raspberry runs as a background service. A connection is established through UDP. All messages are formatted as [JSON](http://www.json.org/).
 
 * <a href="#discovery">Service discovery</a>
 * <a href="#register">Register to a service</a>
