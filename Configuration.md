@@ -5,51 +5,43 @@ Below we provide you with an annotated config file with default settings that co
 The runtime modified config file is located in **/var/lib/airpointr.conf**.
 
 ```ini
-# basic camera parameters
+# Basic camera parameters
 [camera]
 # note: if you set zoom/flip/mirror here it will take precedene over settings you made in the web frontend at next startup
 zoom=1
-#mirror
+# mirror
 mirror=false
-#upside down
+# upside down
 flip=false
-#preview timeout in seconds, -1 means endless preview in the webbrowser, 0 means o preview
-#time is counted from system boot (aka uptime)
+# preview timeout in seconds, -1 means endless preview in the webbrowser, 0 means o preview
+# time is counted from system boot (aka uptime)
 preview_timeout=3600
 
-#embedded web server
-
+# Embedded web server
 [httpserver]
-#listen port
+# listen port
 port=8080
-#bind addr (0.0.0.0 = all interfaces)
+# bind addr (0.0.0.0 = all interfaces)
 host=0.0.0.0
 # auth cookie expiration time, 0= browser session 
 expirationTime=0
-
-#if you set a password using the web frontend it will be stored here as a hash
+# if you set a password using the web frontend it will be stored here as a hash
 password=
-
 
 # gesture server(s)
 [gestureserver]
-
 # UDP server
 udp_enable=true
 udp_port=8980
 udp_bind="0.0.0.0"
-
 #send UDP discovery packets
 udp_discovery=true
-
 # if true all pointer events will be sent broadcast
 udp_broadcast=false
-
 # websocket interface
 websocket_enable=true
 websocket_port=8081
 websocket_bind="0.0.0.0"
-
 #you can give the server a name (airpointr by default)
 websocket_name=airpointr
 
