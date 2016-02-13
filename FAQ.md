@@ -1,13 +1,20 @@
-### The browser preview seems to have a low framerate.
+* <a href="#preview">The browser preview seems to have a low frame-rate</a> 
+* <a href="#timedout">Preview timed out</a>
+* <a href="#library">Library not found</a>
+
+<a name="preview" />
+### The browser preview seems to have a low frame-rate
 
 Some browsers have issues with their websocket implementation on certain OS (namely some Firefox versions on Windows). That will cause WebSocket messages to be buffered and to arrive in bursts (framerate ist still the full 30 Hz but several frames arrive together after a pause of several milliseconds). Furthermore WiFi tends to introduce delays and similar buffering artifacts.
 
+<a name="timedout" />
 ### Preview timed out
 
 The preview says it has timed out directly after starting AirPointr although the timeout is nonzero. For privacy considerations the camera preview feature of AirPointr gets disabled based on **system uptime**. Also the timeout cannot be reset or changed from within the browser interface.
 
 These features are intended to assure that even if the webconfig of AirPointr is reachable (e.g. private LAN) the camera cannot be re-activated without either physical access to the RasPi (power cycling) or console access with sufficient privileges (change your root password...)
 
+<a name="library" />
 ### Library not found
 
 Library not found ("error while loading shared libraries: lib...: cannot open shared object file: No such file or directory")
