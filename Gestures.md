@@ -36,7 +36,7 @@ The data elements that are provided regarding the Pointer are:
 * **moving:** 
 
 
-## 4. Smart Circle
+## 4. Smart Circle (experimental / not yet available)
 
 The smart circle is triggered by a circular hand movement like the normal circle. The smart circle gesture adds the possibility to distinctly select one of four segments by the way the hand quits the circular movement. The segment is selected if you move your hand from the desired segment through the middle of the drawn circle. No selection is made if you quit your movement staying outside the circle.
 
