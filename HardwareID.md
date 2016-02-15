@@ -11,11 +11,10 @@ After you have completed the [installation](https://github.com/airpointr/raspber
 Verify your installation and retrieve the hardware ID by executing "airpointr" with the "--hardware-id" argument.
 
 ```bash
-$ /opt/airpointr/bin/airpointr --hardware-id
-$ 
-$ 
-$ 
-$ 
+pi@raspberry ~ $ airpointr --hardware-id
+Hardware ID: D80AF106160C4287BD882DE842087E9159E774675CFB
+
+pi@raspberry ~ $ 
 ```
 
 This will print your hardware ID for your Raspberry Pi, which you will need when purchasing a license.
