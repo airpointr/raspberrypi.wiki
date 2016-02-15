@@ -24,7 +24,7 @@ This will print your hardware ID for your Raspberry Pi, which you will need when
 Once the AirPointr service is running, you are able to call the web interface with:
 
 ```bash
-http:\\<IP or hostname of Your Raspberry Pi>:<http-port(default=8080)> 
+http://<IP or hostname of Your Raspberry Pi>:<http-port(default=8080)> 
 ```
 
 Selecting the menu option "License Info" will get you the following view: 
