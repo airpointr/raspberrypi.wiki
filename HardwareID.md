@@ -23,3 +23,6 @@ This will print your hardware ID for your Raspberry Pi, which you will need when
 ## Using the web-interface
 
 TBD
+<p align="center">
+  <img width="500" alt="Hardware ID on Web Interface" src="http://airpointr.github.io/raspberrypi/wiki/where_to_find_hardware_id.png"/>
+</p>
