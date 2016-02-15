@@ -18,7 +18,7 @@ The data field of the broadcast message holds the following information structur
 * **hostname:**   \<string\> name of host
 * **tag:**        \<string\> user defined service name
 * **version:**    \<string\> current application version
-* **services:**
+* **services:**   List of \<string\> that are formatted "\<string\>:\<optional_argument\>:\<uint16\>"
     + **udp:**       \<uint16\> udp-port of gesture server, default = 8980
     + **http:**      \<uint16\> port of configuration webserver, default = 8080
     + **ws:**        \<string:uint16\> name:port of websocket interface, default = airpointr:8081
