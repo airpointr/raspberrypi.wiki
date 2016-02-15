@@ -27,14 +27,15 @@ The data field of the broadcast message holds the following information structur
 ```javascript
 {
 	"type": "discovery",
-	"service": "aircircle",
+	"service": "airpointr",
 	"hostname": "raspberrypi",
 	"tag": "",
 	"version": "1.7.0",
-	"services": {
-		"udp": 8980,
-		"http": 8080,
-		"ws": 8081
+	"services": [
+		"udp:8980",
+		"http:8080",
+		"ws:airpointr:8081"
+                ]
 	}
 }
 ```
