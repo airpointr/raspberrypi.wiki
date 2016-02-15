@@ -10,5 +10,5 @@
 | Internet Explorer |                   |  Win 7            | ✓                 |
 | Firefox           | 44.0              |  Win 7            | Laggy             |
 | Google Chrome     | 48.0.2526.111 m   |  Win 7            | Laggy             |
-| Firefox           |                   |  Ubuntu           |                   |
+| Firefox           | 39.0              |  Ubuntu           | Laggy             |
 | Chromium          |                   |  Ubuntu           |                   |
