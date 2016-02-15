@@ -2,7 +2,7 @@
 
 We currently provide a .tar.bz2 for easy installation of AirPointr on your Raspberry Pi. The installation is an easy 5 step process:
 
-1. Download the latest and greatest tarball
+1. Download the latest release tarball
 2. Become root and unpack
 3. <a href="#setup">Run the setup script</a>
 4. <a href="#proper">Check for proper installation</a>
