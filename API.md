@@ -14,7 +14,7 @@ Each AirPointr instance annouces itself using a broadcast on port 8980. The broa
 The data field of the broadcast message holds the following information structure:
 
 * **type:**       \<string\> "discovery" 
-* **service:**    \<string\> "aircircle" 
+* **service:**    \<string\> "airpointr" 
 * **hostname:**   \<string\> name of host
 * **tag:**        \<string\> user defined service name
 * **version:**    \<string\> current application version
