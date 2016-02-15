@@ -13,11 +13,11 @@ The tar unpacks into the /opt directory so everything is in a single place. Nobo
 ```bash
 $ cd opt
 $ sudo -s
-$ wget airpointr.com/pi/airpointr.tbz2
-$ tar xvpf airpointr.tbz2
-$ /opt/airpointr/bin/airpointr --hardware-id
-$ /opt/airpointr/setup.sh
-$ exit
+# wget airpointr.com/pi/airpointr.tbz2
+# tar xvpf airpointr.tbz2
+# /opt/airpointr/bin/airpointr --hardware-id
+# /opt/airpointr/setup.sh
+# exit
 ```
 
 After you have successfully installed AirPointr, it is time to start the service and setup AirPointr to your needs.
