@@ -15,6 +15,9 @@ For this socket a few event hanndler functions can be specified, as you can see 
 
 
 ## Extract and use the pointer input information  
-The function **onPointer(msg)** parses the datafield of the received AirPointr message. The command JSON.parse(msg.data) gives back the struct that the message contains. The exact structure of the struct can is shown [here](https://github.com/airpointr/raspberrypi/wiki/API#message). The example code also shows possible uses of the input data.
-
+The function **onPointer(msg)** parses the datafield of the received AirPointr message. The command
+```bash
+var pointrData = JSON.parse(msg.data);
+```
+gives back the struct that the message contains. The exact structure of the struct can is shown [here](https://github.com/airpointr/raspberrypi/wiki/API#message). The example code also shows possible uses of the input data.
 
