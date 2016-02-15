@@ -66,7 +66,14 @@ A client is registered to the AirPointr service by sending a UDP package directe
 ```
 
 ### Websocket
-//todo
+
+As WebSockets are based on a TCP/IP stream no explicit registration procedure is necessary. After opening the connection to the WebSocket server it will immediately respond with a welcome message formed like this:
+```javascript
+{
+   type:    "info",
+   message: "MYESTRO AirPointr v1.0.0"
+}
+```
 
 <a name="message" />
 ## Pointer messages
