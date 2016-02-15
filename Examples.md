@@ -6,7 +6,7 @@
   <a href="https://github.com/airpointr/raspberrypi/wiki/Music-Player"><img width="500" alt="Rune Audio UI" src="http://airpointr.github.io/raspberrypi/wiki/runeui.jpg"/></a>
 </p>
 
-## Kodi (formerly XMBC)
+## Kodi (formerly XBMC)
 
 [Kodi](http://kodi.tv/) (formerly XBMC) is a free and open-source media player software application. [The tutorial](https://github.com/airpointr/raspberrypi/wiki/Media-Center) shows how to use AirPointr to control your local Kodi installation.
 
