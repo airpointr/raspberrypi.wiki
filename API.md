@@ -74,6 +74,7 @@ As WebSockets are based on a TCP/IP stream no explicit registration procedure is
    message: "MYESTRO AirPointr v1.0.0"
 }
 ```
+After this the server will send JSON messages identical to those of the UDP server on each pointer update.
 
 <a name="message" />
 ## Pointer messages
