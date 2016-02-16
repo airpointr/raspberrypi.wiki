@@ -86,7 +86,6 @@ On every update of the pointer application the server sends a UDP message to eve
 * **events:** list of \<string\>s. Possible entries: "lwipe", "rwipe"
 * **circle:**
   * **active:** \<boolean\> true if the activation circle was detected
-  * **angle:** \<float\> accumulated change of angle
   * **phi:**   \<float\> Angle on the circle in a range of [0..2Pi]
   * **direction:** \<int\> 1: clockwise, -1: counter-clockwise
   * **rotation:**  \<int\> ???
