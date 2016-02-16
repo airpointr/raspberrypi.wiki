@@ -12,16 +12,25 @@ Please make sure you have an up to date version of the Rasbian operating system.
 
 AirPointr Raspberry requires a Raspberry Pi 2 Model B with a Camera Module. This [How-To-Video](https://www.raspberrypi.org/help/camera-module-setup/) shows how to setup the camera module for the Raspberry Pi. 
 
-- [Raspberry Pi 2 Model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
+- [Raspberry Pi 2 Model B*](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
 
 <p align="center">
-  <img width="500" alt="Raspberry Pi 2 Model B" src="http://airpointr.github.io/raspberrypi/wiki/pi2.jpg"/>
+  <img width="500" alt="Raspberry Pi 2 Model B" src="http://airpointr.github.io/raspberrypi/wiki/Pi_2_Model_B.png"/>
 </p>
 
-- [Camera Module](https://www.raspberrypi.org/products/camera-module/) or [NoIR Camera Module](https://www.raspberrypi.org/products/pi-noir-camera/)
+- [Camera Module*](https://www.raspberrypi.org/products/camera-module/) or [NoIR Camera Module*](https://www.raspberrypi.org/products/pi-noir-camera/)
 
 <p align="center">
-  <img width="500" alt="Raspberry Pi Camera NOIR" src="http://airpointr.github.io/raspberrypi/wiki/camera.jpg"/>
+  <img width="500" alt="Raspberry Pi Camera NOIR" src="http://airpointr.github.io/raspberrypi/wiki/camera-module.png"/>
+</p>
+
+- or [NoIR Camera Module*](https://www.raspberrypi.org/products/pi-noir-camera/)
+
+<p align="center">
+  <img width="500" alt="Raspberry Pi Camera NOIR" src="http://airpointr.github.io/raspberrypi/wiki/pi-noir-camera-module.png"/>
 </p>
 
 - A [USB power supply](https://www.raspberrypi.org/products/universal-power-supply/), [Micro SD card](http://thepihut.com/collections/raspberry-pi-sd-cards-and-adapters) and an optional [Wifi USB adapter](https://www.raspberrypi.org/products/usb-wifi-dongle/)
+
+
+<sub>* Raspberry Pi Foundation images released under <a href="https://www.raspberrypi.org/creative-commons/">CC BY-SA</a></sub>
