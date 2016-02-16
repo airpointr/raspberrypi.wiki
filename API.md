@@ -45,16 +45,16 @@ The data field of the broadcast message holds the following information structur
 
 ### UDP
 
-A client is registered to the AirPointr service by sending a UDP package directed to the server using the UDP port published by the discovery message. The data field of the package has to include the keyword "register". The server enlists IP and Port of the received registration message as client, as long as the maximum number of clients (=10) is not exceeded. In response to the registration message the server sends a message with the following content:
+A client is registered to the AirPointr service by sending a UDP packet directed to the server using the UDP port published by the discovery message. The data field of the packet has to start with the string "register". 
+Any further content as well as any packet not starting with "register" will be ignored.
+On recpetion of such register message, the server stores the IP address and originating port of the client and starts sending gesture data to this client. There is a limit of ten (10) simultanous UDP clients on one AirPointr appliance. If this limit is exceeded a negative registration confirmation is returned as lined out below.
+
+** Format of the response message **
 
 * **op:**     \<string\> "register" 
-* **success:** \<string\> <bool> // depending on the success of the registration procedure 
+* **success:** \<bool\> - depending on the success of the registration procedure 
 
-**Register client at server**
-You register to the server by sending an UDP packet staring with "register". This packet has no specific 
-format and anything after "register" will be ignored as will be any packet not starting with the _register_ keyword.
-
-**Server answers client**
+**Example response packet**
 ```javascript
 {
 	"op": "register",
