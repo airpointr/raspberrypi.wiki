@@ -30,21 +30,21 @@ The client provides the basic mpd control functions volume control, play, pause,
 For the volume control the circle gesture is used. To change the volume just draw circles in the viewfield of the camera with your hand. After the first circle the volume control is activated and further circle movement leads to a volume change. Clockwise movement leads to a volume increase and counterclockwise movement to a decrease.
 
 
-The playback functions are controlled with the swipe gesture (continous handmovement from left to right or from right to left, over the whole camera viewfield).
+The playback functions are controlled with the wipe gesture (continous handmovement from left to right or from right to left, over the whole camera viewfield).
 The control works as shown in the following scheme:
 
 ***
 
 mpd state: Stop, Pause
-* swipe form left to rigth -> playback command: start playing
-* swipe form right to left -> playback command: start playing previous track
+* wipe form left to rigth -> playback command: start playing
+* wipe form right to left -> playback command: start playing previous track
 
 
 ***
 
 mpd state: Play
-* swipe form left to rigth -> playback command: start playing next track
-* swipe form right to left -> playback command: pause playback
+* wipe form left to rigth -> playback command: start playing next track
+* wipe form right to left -> playback command: pause playback
 
 # Rune Audio
 
