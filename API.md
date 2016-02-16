@@ -94,6 +94,7 @@ On every update of the pointer application the server sends a UDP message to eve
 * **license:** \<string\> "licensed", "demo" or "invalid"
 
 **Segments**
+
 Each of the segments correspond to 1/8 of the circle. Segment numbers increase counter clockwise with segment 0 being centered around 12 'o clock, segment 1 at 10:30, segment 2 at 9 o'clock and so on.
 
 **Example message**
