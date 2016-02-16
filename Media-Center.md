@@ -34,7 +34,7 @@ When the AirPointr sevice is running, the client registers to the service and ge
 ## Gestures and Control Functions
 
 The client provides the basic Kodi control functions volume control and plaback control (play, pause, next track and previous track).
-For the volume control the [circle gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#1-circle) is used. To change the volume use your hand to draw circles in the viewfield of the camera. After the first circle the volume control is activated and further circle movement leads to a volume change. When the circle is activated you are free to change the direction of your movement, so you can change the volume in both directions. Clockwise movement leads to volume increase and counterclockwise movement to a decrease.
+For the volume control the [circle gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#1-circle) is used. To change the volume use your hand to draw circles in the viewfield of the camera. After the first circle the volume control is activated and further circle movement leads to a volume change. When the circle is activated you are free to change the direction of your movement, so you can adjust the volume in both directions. Clockwise movement leads to volume increase and counterclockwise movement to a decrease.
 
 
 The playback functions are controlled with the [wipe gesture](https://github.com/airpointr/RaspberryPi/wiki/Gestures#2-wipes) .
