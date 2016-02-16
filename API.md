@@ -48,20 +48,17 @@ The data field of the broadcast message holds the following information structur
 A client is registered to the AirPointr service by sending a UDP package directed to the server using the UDP port published by the discovery message. The data field of the package has to include the keyword "register". The server enlists IP and Port of the received registration message as client, as long as the maximum number of clients (=10) is not exceeded. In response to the registration message the server sends a message with the following content:
 
 * **op:**     \<string\> "register" 
-* **success:** \<string\> "true/false" // depending on the success of the registration procedure 
+* **success:** \<string\> <bool> // depending on the success of the registration procedure 
 
 **Register client at server**
-```javascript
-{
-	"op": "register"
-}
-```
+You register to the server by sending an UDP packet staring with "register". This packet has no specific 
+format and anything after "register" will be ignored as will be any packet not starting with the _register_ keyword.
 
 **Server answers client**
 ```javascript
 {
 	"op": "register",
-	"success": "true"
+	"success": true
 }
 ```
 
@@ -81,19 +78,19 @@ After this the server will send JSON messages identical to those of the UDP serv
 
 On every update of the pointer application the server sends a UDP message to every enlisted client. This message contains the pointer information formated as follows:
 
-* **type:**   \<string\> "pointer" 
+* **type:**   \<string\> "pointer"
 * **x:**      \<string\> x-coordinate [0..1]
 * **y:**      \<string\> y-coordinate [0..1]
-* **active:** \<boolean\> 
-* **moving:** \<boolean\> 
-* **events:** \<string\> "lwipe", "rwipe" or ""(empty)
+* **active:** \<boolean\> true if an object is being tracked
+* **moving:** \<boolean\> true if the object is moving
+* **events:** list of \<string\>s. Possible entries: "lwipe", "rwipe"
 * **circle:**
-  * **active:** \<boolean\>
+  * **active:** \<boolean\> true if the activation circle was detected
   * **angle:** \<float\> accumulated change of angle
-  * **phi:**   \<float\> [0..2Pi]
-  * **direction:** \<int\> 1: clockwise, -1: anti-clockwise
+  * **phi:**   \<float\> Angle on the circle in a range of [0..2Pi]
+  * **direction:** \<int\> 1: clockwise, -1: counter-clockwise
   * **rotation:**  \<int\> ???
-  * **turns:**     \<int\> number of turn accumulated, >0 clockwise else anti-clockwise
+  * **turns:**     \<int\> number of turn accumulated, >0 clockwise, <0 counter-clockwise
   * **segment:**   \<int\> [0..7]
 * **license:** \<string\> "licensed", "demo" or "invalid"
 
@@ -103,12 +100,11 @@ On every update of the pointer application the server sends a UDP message to eve
 	"type": "pointer",
 	"x": 0.5,
 	"y": 0.25,
-	"active": 1,
-	"moving": 1,
-	"events": "",
+	"active": true,
+	"moving": false,
+	"events": [],
 	"circle": {
-		"active": 1,
-		"angle": 0,
+		"active": true,
 		"phi": 0,
 		"direction": 1,
 		"rotation": 1,
