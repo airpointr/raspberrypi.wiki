@@ -87,11 +87,14 @@ On every update of the pointer application the server sends a UDP message to eve
 * **circle:**
   * **active:** \<boolean\> true if the activation circle was detected
   * **phi:**   \<float\> Angle on the circle in a range of [0..2Pi]
-  * **direction:** \<int\> 1: clockwise, -1: counter-clockwise
-  * **rotation:**  \<int\> ???
+  * **direction:** \<int\> 1: ccw, -1: clockwise
+  * **rotation:**  \<int\> -1: clockwise, 0: no movement, 1: ccw
   * **turns:**     \<int\> number of turn accumulated, >0 clockwise, <0 counter-clockwise
-  * **segment:**   \<int\> [0..7]
+  * **segment:**   \<int\> [0..7], (description below)
 * **license:** \<string\> "licensed", "demo" or "invalid"
+
+**Segments**
+Each of the segments correspond to 1/8 of the circle. Segment numbers increase counter clockwise with segment 0 being centered around 12 'o clock, segment 1 at 10:30, segment 2 at 9 o'clock and so on.
 
 **Example message**
 ```javascript
