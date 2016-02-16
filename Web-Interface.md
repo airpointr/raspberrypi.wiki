@@ -4,11 +4,11 @@
 
 | Browser           | Version           | Operating System  | Success           |
 |-------------------|-------------------|-------------------|:-----------------:|
-| Firefox           | 44.0              |  Win 8            | ✓                 |
-| Google Chrome     | 48.0.2564.97 m    |  Win 8            | ✓                 |
-| Internet Explorer | 11.0.9600.18161   |  Win 8            | ✓                 |
-| Internet Explorer |                   |  Win 7            | ✓                 |
-| Firefox           | 44.0              |  Win 7            | Laggy             |
-| Google Chrome     | 48.0.2526.111 m   |  Win 7            | Laggy             |
-| Firefox           | 39.0              |  Ubuntu           | Laggy             |
-| Chromium          |                   |  Ubuntu           |                   |
+| Firefox           | 44.0              |  Win 8  (64-bit)  | ✓                 |
+| Google Chrome     | 48.0.2564.97 m    |  Win 8  (64-bit)  | ✓                 |
+| Internet Explorer | 11.0.9600.18161   |  Win 8  (64-bit)  | ✓                 |
+| Internet Explorer |                   |  Win 7  (64-bit)  | ✓                 |
+| Firefox           | 44.0              |  Win 7  (64-bit)  | Laggy             |
+| Google Chrome     | 48.0.2526.111 m   |  Win 7  (64-bit)  | Laggy             |
+| Firefox           | 44.0.2            |  Ubuntu 14.04 (64-bit)  | ✓                 |
+| Chromium          | 48.0.2564.82      |  Ubuntu 14.04 (64-bit)  | ✓                 |
