@@ -12,5 +12,7 @@
 | Google Chrome     | 48.0.2526.111 m   |  Win 7  (64-bit)  | Laggy             |
 | Firefox           | 44.0.2            |  Ubuntu 14.04 (64-bit)  | ✓                 |
 | Chromium          | 48.0.2564.82      |  Ubuntu 14.04 (64-bit)  | ✓                 |
+| Firefox           | 43.0              |  Android 5.5.1    | ✓                 |
+| Chrome            | 47.0.2526.83      |  Android 5.5.1    | ✓                 |
 
 Note that Browser and Operating System are not the only parameters regarding a smooth preview behaviour. Network aspects, as connection type (Wirless/Cable) or network traffic, can also have an impact on the performance.
