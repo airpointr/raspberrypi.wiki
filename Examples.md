@@ -20,3 +20,5 @@ AirPointr Raspberry provides a WebSocket interface. Therefore AirPointr can easi
 <p align="center">
   <a href="https://github.com/airpointr/raspberrypi/wiki/HTML5-WebSocket"><img width="500" alt="HTML5 WebSocket" src="http://airpointr.github.io/raspberrypi/wiki/html5-topper.png"/></a>
 </p> 
+
+<sub>* HTML5 image released under <a href="https://www.w3.org/html/logo/">CC BY 3.0</a></sub>
