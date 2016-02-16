@@ -12,19 +12,19 @@ just as well with all three running on the same Raspberry Pi.
 4. The client script makes use of the python package python-jsonrpc, which has to be installed first:  
   * We recommend using the python package managment tool pip, for the installation of the additional package  
 -->Documentation and installation guide: https://pip.pypa.io  
-  * To install mpd with pip just use the command: `pip install python-jsonrpc`
+  * To install python-jsonrpc with pip just use the command: `pip install python-jsonrpc`
 
 ## Configurating Kodi
 
 The client script makes use of the webserver service of the Kodi mediaplayer. So this service has to be enabled in order to use the client:
 * Over the Kodi GUI:  Settings → Services → Webserver → Allow control of Kodi via HTTP
 
-As the Kodi AirPointr Client only controls the very basic functions of Kodi, therefore you have to select the media files that should be played with the Kodi GUI and start the player, before the playback control functions of the script can be used.
+The Kodi AirPointr Client only controls the very basic functions of Kodi, therefore you have to select the media files that should be played with the Kodi GUI and start the player, before the playback control functions of the script can be used.
 
 
 ## Get the client running
 
-If AirPointr service, kodi and client are running on the same machine, the client script can be used without alterations.
+If AirPointr service, Kodi and AirPointr client should run on the same machine, the client script can be used without alterations.
 * Just start the script with the command: 
 <pre>
 python \<path_to_client_script>/kodi_airpointr_client.py
@@ -34,10 +34,10 @@ When the AirPointr sevice is running, the client registers to the service and ge
 ## Gestures and Control Functions
 
 The client provides the basic Kodi control functions volume control and plaback control (play, pause, next track and previous track).
-For the volume control the circle gesture is used. To change the volume just draw circles in the viewfield of the camera with your hand. After the first circle the volume control is activated and further circle movement leads to a volume change. Clockwise movement leads to volume increase and counterclockwise movement to a decrease.
+For the volume control the [circle gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#1-circle) is used. To change the volume use your hand to draw circles in the viewfield of the camera. After the first circle the volume control is activated and further circle movement leads to a volume change. After the circle is activatet you are free to change the direction of your movement, so you can change the volume in both directions. Clockwise movement leads to volume increase and counterclockwise movement to a decrease.
 
 
-The playback functions are controlled with the [wipe gesture](https://github.com/airpointr/RaspberryPi/wiki/Gestures) .
+The playback functions are controlled with the [wipe gesture](https://github.com/airpointr/RaspberryPi/wiki/Gestures#2-wipes) .
 The control works as shown in the following scheme:
 
 ***
