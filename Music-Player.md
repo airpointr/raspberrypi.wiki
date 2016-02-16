@@ -11,9 +11,9 @@ Generally it is possible to to run these three components on seperate machines, 
 -->Documentation and installation guide: https://pip.pypa.io  
   * To install mpd with pip just use the command: `pip install python-mpd2`
 
-## Starting the mpd
+## Starting mpd
 
-In the standard configuration, the mpd listens to port 6600 on localhost for control input. The configuration of the script only has to be changed if the client script runs on a different machine.
+In the standard configuration, mpd listens to port 6600 on localhost for control input. The configuration of the script only has to be changed if the client script runs on a different machine.
 As the Airpointr client only controls playback and volume, you have to setup your playlist with a different mpd-client i.e. mpc (music player client).
 
 ## Get the client running
