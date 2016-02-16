@@ -43,11 +43,11 @@ The control works as shown in the following scheme:
 ***
 
 Playback state: Pause
-* swipe form left to rigth -> playback command: start playing
-* swipe form right to left -> playback command: start playing previous track
+* wipe form left to rigth -> playback command: start playing
+* wipe form right to left -> playback command: start playing previous track
 
 ***
 
 Playback state: Play
-* swipe form left to rigth -> playback command: start playing next track
-* swipe form right to left -> playback command: pause playback
+* wipe form left to rigth -> playback command: start playing next track
+* wipe form right to left -> playback command: pause playback
