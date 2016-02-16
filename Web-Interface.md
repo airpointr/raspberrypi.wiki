@@ -4,9 +4,9 @@
 
 | Browser           | Version           | Operating System  | Success           |
 |-------------------|-------------------|-------------------|:-----------------:|
+| Internet Explorer | 11.0.9600.18161   |  Win 8  (64-bit)  | ✓                 |
 | Firefox           | 44.0              |  Win 8  (64-bit)  | ✓                 |
 | Google Chrome     | 48.0.2564.97 m    |  Win 8  (64-bit)  | ✓                 |
-| Internet Explorer | 11.0.9600.18161   |  Win 8  (64-bit)  | ✓                 |
 | Internet Explorer |                   |  Win 7  (64-bit)  | ✓                 |
 | Firefox           | 44.0              |  Win 7  (64-bit)  | Laggy             |
 | Google Chrome     | 48.0.2526.111 m   |  Win 7  (64-bit)  | Laggy             |
