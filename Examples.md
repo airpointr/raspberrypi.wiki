@@ -18,5 +18,5 @@
 
 AirPointr Raspberry provides a WebSocket interface. Therefore AirPointr can easily be integrated into websites without the need of an additional plugin. Modern mobile browser also have WebSocket support. Have a look at [this tutorial](https://github.com/airpointr/raspberrypi/wiki/HTML5-WebSocket) how to integrate AirPointr into your website.
 <p align="center">
-  <a href="https://github.com/airpointr/raspberrypi/wiki/HTML5-WebSocket"><img width="500" alt="HTML5 WebSocket" src="http://airpointr.github.io/raspberrypi/wiki/html5.jpg"/></a>
+  <a href="https://github.com/airpointr/raspberrypi/wiki/HTML5-WebSocket"><img width="500" alt="HTML5 WebSocket" src="http://airpointr.github.io/raspberrypi/wiki/html5-topper.png"/></a>
 </p> 
