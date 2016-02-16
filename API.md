@@ -16,7 +16,7 @@ The data field of the broadcast message holds the following information structur
 * **type:**       \<string\> "discovery" 
 * **service:**    \<string\> "airpointr" 
 * **hostname:**   \<string\> name of host
-* **tag:**        \<string\> user defined service name
+* **tag:**        \<string\> user defined identifier
 * **version:**    \<string\> current application version
 * **services:**   List of \<string\> that are formatted "\<string\>:\<optional_argument\>:\<uint16\>"
     + **udp:**       \<uint16\> udp-port of gesture server, default = 8980
