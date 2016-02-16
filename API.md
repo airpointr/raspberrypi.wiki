@@ -49,7 +49,7 @@ A client is registered to the AirPointr service by sending a UDP packet directed
 Any further content as well as any packet not starting with "register" will be ignored.
 On recpetion of such register message, the server stores the IP address and originating port of the client and starts sending gesture data to this client. There is a limit of ten (10) simultanous UDP clients on one AirPointr appliance. If this limit is exceeded a negative registration confirmation is returned as lined out below.
 
-** Format of the response message **
+**Format of the response message**
 
 * **op:**     \<string\> "register" 
 * **success:** \<bool\> - depending on the success of the registration procedure 
