@@ -26,5 +26,5 @@ var pointrData = JSON.parse(msg.data);
 gives back the struct that the message contains. The exact structure of this struct is shown [here](https://github.com/airpointr/raspberrypi/wiki/API#message). Additionally you can obtain some possible use cases from the example code.
 
 <p align="center">
-  <img width="500" alt="Gesture Preview" src="http://airpointr.github.io/raspberrypi/wiki/html5_example.png.gif"/>
+  <img width="500" alt="Gesture Preview" src="http://airpointr.github.io/raspberrypi/wiki/html5_example.png"/>
 </p> 
