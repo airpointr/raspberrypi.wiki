@@ -3,6 +3,10 @@ The camera image and gesture preview is the main feature of the AirPointr Web In
 
 With the help of the preview function you are able to monitor and adjust the camera viewfield. With the additional control elements zoom, mirror and flip you have the freedom to adapt the camera perspective for any possible use case.
 
+## Information and Licensing
+
+## Logon function
+
 <a name="websocket" /a>
 ## WebSocket compatibility
 
