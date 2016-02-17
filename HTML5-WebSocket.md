@@ -4,7 +4,7 @@ The HTML5 example is given in form of the gesture preview that is used in the Ai
 ```
 <ws_host> = hostname or IP of your Raspberry Pi running the AirPointr service
 ```
-The index.htm contains a canvas that is used for the gesture preview. The preview functions are implemented in javascript in the file preview.js. This file contains two major functions that show how to:
+The **index.htm** contains a canvas that is used for the gesture preview. The preview functions are implemented in javascript in the file **preview.js**. This file contains two major functions that show how to:
 
 ## Establish a websocket connection 
 How to open a websocket connecection is implemented in the function **initSocket(ws_host, ws_port, ws_path)**. To open the connection you first have to specify the URI (Uniform Resource Identifier), which in the end looks like something like this:  
