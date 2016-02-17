@@ -108,7 +108,7 @@ Each of the segments correspond to 1/8 of the circle. Segment numbers increase c
 	"events": [],
 	"circle": {
 		"active": true,
-		"phi": 0,
+		"phi": 0.0,
 		"direction": 1,
 		"rotation": 1,
 		"turns": 0,
