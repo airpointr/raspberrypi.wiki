@@ -1,6 +1,6 @@
 # HTML5 example
 
-The HTML5 example is given in form of the gesture preview that is used in the AirPointr web interface. You can get the source code of a simplified example [here](http://airpointr.github.io/raspberrypi/wiki/web_interface_index.htm). Download all containing files into a local folder. Befor opening the index.htm in your web browser, you will first have to specify the hostname of your Raspberry Pi in line 13:
+The HTML5 example is given in form of the gesture preview that is used in the AirPointr web interface. You can get the source code of a simplified example [here](http://airpointr.github.io/raspberrypi/examples/HTML5/PreviewCanvas). Download all containing files into a local folder. Befor opening the index.htm in your web browser, you will first have to specify the hostname of your Raspberry Pi in line 13:
 ```
 <ws_host> = hostname or IP of your Raspberry Pi running the AirPointr service
 ```
