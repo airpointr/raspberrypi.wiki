@@ -24,13 +24,14 @@ preview_timeout=-1
 ```
 
 #### Explore the features
-The recognized gestures are symbolically displayed as an overlay to the camera image. Therefore the preview can be used to explore the functionality of AirPointr and to get a feeling of how the different gestures work.
+The recognized gestures of the AirPointr service are symbolically displayed as an overlay to the camera image. Therefore the preview can be used to explore the functionality of AirPointr and to get a feeling of how the different gestures work.
 
 <p align="center">
 <img width="500" alt="Gesture Preview" src="http://airpointr.github.io/raspberrypi/wiki/screenshot_gesture_preview.png"/></a>
 </p>
 
 ## Information and Licensing
+The menu options .. //TODO
 
 ## Logon function
 
