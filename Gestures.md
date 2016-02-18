@@ -22,6 +22,5 @@ The AirPointr service recognizes the position of a moving hand and exports the p
   <img width="500" alt="Pointer" src="http://airpointr.github.io/raspberrypi/wiki/pointer_with_preview.gif"/>
 </p>
 
-Additionally to the pointer coordinates there are the two output variables "active" and "moving" that reflect the current pointer status.
-
+Additionally to the pointer coordinates there are the two output variables "active" and "moving" that reflect the current pointer status. The defenition of these variables can be found [here](https://github.com/airpointr/raspberrypi/wiki/API#pointer-messages).
 
