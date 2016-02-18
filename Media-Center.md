@@ -19,7 +19,8 @@ just as well with all three running on the same Raspberry Pi. The python script 
 The client script makes use of the webserver service of the Kodi mediaplayer. So this service has to be enabled in order to use the client:
 * Over the Kodi GUI:  Settings → Services → Webserver → Allow control of Kodi via HTTP
 
-The Kodi AirPointr Client only controls the very basic functions of Kodi, therefore you have to select the media files that should be played with the Kodi GUI and start the player, before the playback control functions of the script can be used.
+The Kodi AirPointr Client only controls the very basic functions of Kodi, therefore you have to select the media files that should be played with the Kodi GUI and start the player, before the playback control functions of the script can be used.  
+As both applications AirPointr and Kodi use port 8080 as default for the web interface access, at least one has to be changed in order to run both applications parallel.
 
 
 ## Get the client running
