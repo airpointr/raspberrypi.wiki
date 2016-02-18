@@ -10,7 +10,7 @@ With the help of the preview function you are able to monitor and adjust the cam
 
 #### Preview timeout
 To protect your privacy AirPointr incorporates a timeout timer that will disable the live preview after a certain
-*system uptime*. This timeout defaults to ten (10) minutes and can be set in /etc/airpointr.conf.
+*system uptime*. This timeout defaults to sixty (60) minutes and can be set in /etc/airpointr.conf.
 The timeout value is loaded from the config file upon system startup.
 Once the timeout has expired the live camera image is replaced by a static "lockout" image.
 
@@ -30,10 +30,7 @@ The recognized gestures of the AirPointr service are symbolically displayed as a
 <img width="500" alt="Gesture Preview" src="http://airpointr.github.io/raspberrypi/wiki/screenshot_gesture_preview.png"/></a>
 </p>
 
-## Information and Licensing
-The menu options .. //TODO
 
-## Logon function
 
 <a name="websocket" /a>
 ## WebSocket compatibility
