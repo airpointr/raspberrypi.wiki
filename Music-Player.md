@@ -1,7 +1,8 @@
 # mpd AirPointr Client
 
-The standard application of the client script is when it is running on the same machine as the AirPointr service and mpd that should be controlled.
-Generally it is possible to to run these three components on seperate machines, but it works best if at least AirPointr service and client are running on a Raspberry Pi.
+In the standard application the client script is running on the same machine as the AirPointr service and the music player that should be controlled.
+Generally it is possible to to run these three components on seperate machines, but it works 
+just as well with all three running on the same Raspberry Pi.
 
 ## Requirements and Groundwork
 
