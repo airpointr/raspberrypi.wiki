@@ -4,7 +4,19 @@ The camera image and gesture preview is the main feature of the AirPointr Web In
 #### Set up your camera
 With the help of the preview function you are able to monitor and adjust the camera angle. With the additional control elements zoom, mirror and flip you have the freedom to adapt the camera perspective for any possible use case.
 
-As a measure to protect your privacy the preview with camera image is limited by a preview timeout. After a customizable period of time the live camera image is no longer accessible and a privacy notice is shown in the preview. The option how to set the preview timeout is discribed [here](https://github.com/airpointr/raspberrypi/wiki/Configuration). The default value for the preview timeout is set to 10 minutes and a warning is displayed in the web interface if the preview timeout is turned off
+To protect your privacy AirPointr incorporates a timeout timer that will disable the live preview after a certain
+*system uptime*. This timeout defaults to ten (10) minutes and can be set in /etc/airpointr.conf.
+The timeout value is loaded from the config file upon system startup.
+Once the timeout has expired the live camera image is replaced by a static "lockout" image.
+
+The currently active timeout value can be verified on the "About AirPointr" page of the web frontend.
+
+You can disable the timeout completely by setting it to -1 in the config file. In that case an a notice will be displayed on the preview page of the web frontend.
+
+```ini
+[camera]
+preview_timeout=-1
+```
 
 #### Explore the features
 The recognized gestures are symbolically displayed as an overlay to the camera image. Therefore the preview can be used to explore the functionality of AirPointr and to get a feeling of how the different gestures work.
