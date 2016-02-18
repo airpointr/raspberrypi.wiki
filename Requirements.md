@@ -2,11 +2,13 @@ AirPointr uses your Raspberry Pi’s camera module (IR or Color) to provide full
 
 Below we compiled a list of bits an pieces required to use AirPointr Raspberry
 
-## Linux (Raspbian, ...)
+## Linux (Raspbian)
 
 AirPointr requires your Raspberry Pi to be running on Linux.
-While we assume that you are using a current version of Raspbian others like Arch or 
-the Arch-based distribution "RuneAudio" should work as well.
+Throughout our documentation we assume that you are running an up-to-date Raspbian.
+
+Other distributions like Arch or RuneAudio should work as well but we generally cannot
+provide installation support for those.
 
 **Setup an SD card**: If you install from scratch follow [this tutorial](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) provided by the Raspberry Pi foundation.
 
