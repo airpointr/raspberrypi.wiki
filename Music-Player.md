@@ -6,7 +6,7 @@ just as well with all three running on the same Raspberry Pi. The python script 
 
 ## Requirements and Groundwork
 
-1. The client needs a python interpreter, which should already be available on your raspi
+1. The client needs a python interpreter, which is generally already present on your Raspberry Pi
 2. The client script makes use of the python package [mpd2](https://pypi.python.org/pypi/python-mpd2), which has to be installed first:  
   * We recommend using the python package managment tool pip, for the installation of the additional package  
 -->Documentation and installation guide: https://pip.pypa.io  
