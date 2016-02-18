@@ -2,6 +2,7 @@
 * <a href="#timedout">Preview timed out</a>
 * <a href="#library">Library not found</a>
 
+
 ***
 
 <a name="preview" />
@@ -23,5 +24,18 @@ Library not found ("error while loading shared libraries: lib...: cannot open sh
 
 Well... uhm... that shouldn't happen. Usually this only happens if you try to run the binary airpointr executable directly (airpointr.bin) instead of the loader script (which sets library search paths accordingly).
 
-If you still run into this kind of an error, please do not hesitate to send email to our support stating the exact error
-and your specific linux distribution.
+If you still run into this kind of an error, please do not hesitate to send email to our support stating the exact error and your specific linux distribution.
+
+<a name="ENOSP" />
+### AirPointr raspberry does not start and output error messages
+
+Again - that should not happen but there is one well kown case where this might happen:
+If your camera is in use by another application AirPointr Raspberry will not be able to initialize it.
+In that case the program will terminate with an error like
+```
+[critical] camera thread returned nonzero (70) - terminating
+```
+The lines above that message will generally give you more details on the cause. If you get something
+like 
+```mmal_vc_component_enable: failed to enable component: ENOSPC```
+you may want to check that no other program is currently using your camera. Furthermore make sure you have enabled the camera using raspi-config.
