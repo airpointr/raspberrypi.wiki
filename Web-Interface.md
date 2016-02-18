@@ -1,7 +1,9 @@
 ## Preview
-The camera image and gesture preview is the main feature of the AirPointr Web Interface. The preview shows the exact camera viewfield that is processed for the gesture recognition. The recognized gestures are symbolically displayed as an overlay to the camera image. Therefore the preview can be used to explore the functionality of AirPointr and to get a feeling of how the different gestures work.
+The camera image and gesture preview is the main feature of the AirPointr Web Interface. The preview shows the exact camera viewfield that is processed for the gesture recognition. It is essentially intendet for the isntallation
 
-With the help of the preview function you are able to monitor and adjust the camera angle. With the additional control elements zoom, mirror and flip you have the freedom to adapt the camera perspective for any possible use case.
+The recognized gestures are symbolically displayed as an overlay to the camera image. Therefore the preview can be used to explore the functionality of AirPointr and to get a feeling of how the different gestures work.
+
+
 
 ## Information and Licensing
 
