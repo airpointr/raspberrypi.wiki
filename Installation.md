@@ -11,11 +11,10 @@ We currently provide a .tar.bz2 for easy installation of AirPointr on your Raspb
 The tar unpacks into the /opt directory so everything is in a single place. Nobody likes having files spilled all over the system so we don't do so.
 
 ```
-$ cd opt
 $ sudo -s
+# cd /
 # wget https://airpointr.com/pi/latest_release
 # tar xvpf airpointr.tbz2
-# /opt/airpointr/bin/airpointr --hardware-id
 # /opt/airpointr/setup.sh
 # exit
 ```
