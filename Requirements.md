@@ -1,12 +1,16 @@
 AirPointr uses your Raspberry Pi’s camera module (IR or Color) to provide full-featured touchless input capabilities to your device.
 
-## Raspbian Operating System
+Below we compiled a list of bits an pieces required to use AirPointr Raspberry
 
-Please make sure you have an up to date version of the Rasbian operating system.
+## Linux (Raspbian, ...)
 
-**Setup a SD card**: If you install from scratch follow [this tutorial](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) provided by the Raspberry Pi foundation.
+AirPointr requires your Raspberry Pi to be running on Linux.
+While we assume that you are using a current version of Raspbian others like Arch or 
+the Arch-based distribution "RuneAudio" should work as well.
 
-**Update a Rasbian installation**: If you want to update your existing installation follow [this tutorial](https://www.raspberrypi.org/documentation/raspbian/updating.md) provided by the Raspberry Pi foundation.
+**Setup an SD card**: If you install from scratch follow [this tutorial](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) provided by the Raspberry Pi foundation.
+
+**Update your Raspbian installation**: If you want to update your existing installation follow [this tutorial](https://www.raspberrypi.org/documentation/raspbian/updating.md) provided by the Raspberry Pi foundation.
 
 ## Hardware components
 
