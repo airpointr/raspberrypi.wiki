@@ -8,7 +8,7 @@ just as well with all three running on the same Raspberry Pi. The python script 
 
 1. Kodi has to be installed on your Raspberry Pi ([How to install Kodi](http://kodi.wiki/view/HOW-TO:Install_Kodi_on_Raspberry_Pi))
 2. You need a display and a keyboard to configure Kodi
-3. The client needs a python interpreter, which should already be available on your raspi
+3. The client needs a python interpreter, which is generally already present on your Raspberry Pi
 4. The client script makes use of the python package python-jsonrpc, which has to be installed first:  
   * We recommend using the python package managment tool pip, for the installation of the additional package  
 -->Documentation and installation guide: https://pip.pypa.io  
