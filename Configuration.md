@@ -4,6 +4,11 @@ Below we provide you with an annotated config file with default settings that co
 
 The runtime modified config file is located in **/var/lib/airpointr.conf**.
 
+The config file in /etc always takes precedence over the file in /var/lib.
+Furthermore the settings made in /etc/airpointr.conf will get cached in /var/lib/. This meany that anything that was changed from default in /etc will persist in /var/lib (and must be removed from both files to restore to defaults).
+
+Typically the file in /etc would only contain settings such as the preview timeout and the license information
+
 ```ini
 # Basic camera parameters
 [camera]
