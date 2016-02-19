@@ -24,7 +24,7 @@ AirPointr Raspberry requires a Raspberry Pi 2 Model B with a Camera Module. This
   <img width="500" alt="Raspberry Pi 2 Model B" src="http://airpointr.github.io/raspberrypi/wiki/Pi_2_Model_B.png"/>
 </p>
 
-- [Camera Module*](https://www.raspberrypi.org/products/camera-module/) or [NoIR Camera Module*](https://www.raspberrypi.org/products/pi-noir-camera/)
+- [Camera Module*](https://www.raspberrypi.org/products/camera-module/)
 
 <p align="center">
   <img width="500" alt="Raspberry Pi Camera NOIR" src="http://airpointr.github.io/raspberrypi/wiki/camera-module.png"/>
