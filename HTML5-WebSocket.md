@@ -15,7 +15,7 @@ With this URI the websocket connection can be established by creating a new sock
 ```bash
 mySocket = new WebSocket(URI);
 ```
-For this socket a few event hanndler functions can be specified, as you can see in the code. For the reception of the AirPointr messages the event handler mySocket.onmessage is linked with our function for the extraction of the pointer information **onPointer(msg)**.
+For this socket a few event hanndler functions can be specified, as you can see in the code. For the reception of the AirPointr messages the event handler "mySocket.onmessage" is linked with our function for the extraction of the pointer information **onPointer(msg)**.
 
 
 ## Extract and use the pointer input information  
