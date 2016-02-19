@@ -28,7 +28,7 @@ When the AirPointr sevice is running, the client registers to the service and ge
 ## Gestures and Control Functions
 
 The client provides the basic mpd control functions volume control, play, pause, next track and previous track.
-For the volume control the [circle gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#1-circle) is used. To change the volume use your hand to draw circles in the viewfield of the camera. After the first circle the volume control is activated and further circle movement leads to a volume change. When the circle is activated you are free to change the direction of your movement, so you can change the volume in both directions. Clockwise movement leads to volume increase and counterclockwise movement to a decrease.
+For the volume control the [circle gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#1-circle) is used. To change the volume use your hand to draw circles in the viewfield of the camera. After the first circle the volume control is activated and further circle movement leads to a volume change. When the circle is activated you are free to change the direction of your movement, so you can change the volume in both directions. Clockwise movement leads to volume increase and counterclockwise movement to a decrease. (Note that effective circle direction is affected by the options mirror and flip that can be configured over the web interface)
 
 
 The playback functions are controlled with the wipe gesture (continous handmovement from left to right or from right to left, over the whole camera viewfield).
