@@ -16,7 +16,7 @@ Once the timeout has expired the live camera image is replaced by a static "lock
 
 The currently active timeout value can be verified on the "About AirPointr" page of the web frontend.
 
-You can disable the timeout completely by setting it to -1 in the config file. In that case an a notice will be displayed on the preview page of the web frontend.
+You can disable the timeout completely by setting it to -1 in the config file. In that case a notice will be displayed on the preview page of the web frontend.
 
 ```ini
 [camera]
