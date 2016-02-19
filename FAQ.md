@@ -1,9 +1,15 @@
+* <a href="#gpu">Stuttering if another process uses the GPU</a> 
 * <a href="#preview">The browser preview seems to have a low frame-rate</a> 
 * <a href="#timedout">Preview timed out</a>
 * <a href="#library">Library not found</a>
 * <a href="#ENOSP">AirPointr raspberry does not start, outputs error messages</a>
 
 ***
+
+<a name="gpu" />
+### Stuttering if another process uses the GPU
+
+AirPointr Raspberry uses the GPU for preprocessing. Thus if another process such as an OpenGL application uses the GPU, camera frames will be dropped. Please make sure that no other process uses 3D acceleration while AirPointr is running. 
 
 <a name="preview" />
 ### The browser preview seems to have a low frame-rate
