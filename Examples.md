@@ -8,7 +8,7 @@
 
 ## Kodi (formerly XBMC)
 
-[Kodi](http://kodi.tv/) (formerly XBMC) is a free and open-source media player software application. [The tutorial](https://github.com/airpointr/raspberrypi/wiki/Media-Center) shows how to use AirPointr to control your local Kodi installation.
+[Kodi](http://kodi.tv/) (formerly XBMC) is a free and open-source media player software application. [The tutorial](https://github.com/airpointr/raspberrypi/wiki/Media-Center) shows how to use AirPointr and your Raspberry Pi to control your local Kodi installation.
 
 <p align="center">
   <a href="https://github.com/airpointr/raspberrypi/wiki/Media-Center"><img width="500" alt="Kodi Media Center" src="http://airpointr.github.io/raspberrypi/wiki/kodi.jpg"/></a>
