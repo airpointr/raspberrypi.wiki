@@ -45,7 +45,7 @@ Well... uhm... that shouldn't happen. Usually this only happens if you try to ru
 If you still run into this kind of an error, please do not hesitate to send email to our support stating the exact error and your specific linux distribution.
 
 <a name="ENOSP" />
-### AirPointr raspberry does not start, outputs error messages
+### AirPointr Raspberry does not start, outputs error messages
 
 Again - that should not happen but there is one well kown case where this might happen:
 If your camera is in use by another application AirPointr Raspberry will not be able to initialize it.
