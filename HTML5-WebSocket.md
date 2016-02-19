@@ -23,7 +23,7 @@ The function **onPointer(msg)** parses the datafield of the received AirPointr m
 ```bash
 var pointrData = JSON.parse(msg.data);
 ```
-gives back the struct that the message contains. The exact structure of this struct is shown [here](https://github.com/airpointr/raspberrypi/wiki/API#message). Additionally you can obtain some possible use cases from the example code.
+gives back the struct that the message contains. The exact structure of this struct is shown [here](https://github.com/airpointr/raspberrypi/wiki/API#message). Feel free to examine the example code to find out how you can use the pointer data and to obtain some possible use cases for your projects.
 
 <p align="center">
   <img width="500" alt="Gesture Preview" src="http://airpointr.github.io/raspberrypi/wiki/html5_example.png"/>
