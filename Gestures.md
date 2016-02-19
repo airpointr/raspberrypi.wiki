@@ -8,7 +8,7 @@ The circle gesture is triggered by a circular hand movement.
 Once the hand movement has completed a full circle, the circle specific output variables become valid. A detailed explanation of these variables can be found [here](https://github.com/airpointr/raspberrypi/wiki/API#pointer-messages). Typical use cases for the circle gesture are for example any kind of menu selection or controlling the volume of a device.
 
 ## 2. Wipes
-The wipe gesture is triggered by a continuous horizontal hand movement that covers a major part of the cameras viewfield. The ouput differentiates between a left wipe and a right wipe. This information is reflected in the pointer message described [here](https://github.com/airpointr/raspberrypi/wiki/API#message).
+The wipe gesture is triggered by a continuous horizontal hand movement that covers a major part of the cameras viewfield. The ouput differentiates between a left wipe and a right wipe. This information is reflected in the pointer message as described [here](https://github.com/airpointr/raspberrypi/wiki/API#message).
 <p align="center">
   <img width="500" alt="Wipe Gesture" src="http://airpointr.github.io/raspberrypi/wiki/wipe_with_preview.gif"/>
 </p> 
