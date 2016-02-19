@@ -35,6 +35,8 @@ The recognized gestures of the AirPointr service are symbolically displayed as a
 <a name="websocket" /a>
 ## WebSocket compatibility
 
+The preview uses a websocket connection for the gesture input. The following table lists the websocket performance of some tested browser configurations:
+
 | Browser           | Version           | Operating System  | Success           |
 |-------------------|-------------------|-------------------|:-----------------:|
 | Internet Explorer | 11.0.9600.18161   |  Win 8  (64-bit)  | ✓                 |
