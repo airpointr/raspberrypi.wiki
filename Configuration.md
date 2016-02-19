@@ -46,9 +46,9 @@ udp_broadcast=false
 websocket_enable=true
 websocket_port=8081
 websocket_bind="0.0.0.0"
-#you can give the server a name (airpointr by default)
+# you can give the server a name (airpointr by default)
 websocket_name=airpointr
 
 [license]
-#here airpointr will store your license key
+# here airpointr will store your license key
 ```
