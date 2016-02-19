@@ -30,7 +30,7 @@ Before starting the AirPointr client for Kodi you have to specify the hostname (
 <pre>
 python \<path_to_client_script\>/kodi_airpointr_client.py
 </pre>
-When the AirPointr sevice is running, the client registers to the service and gets the Pointer Information over the ethernet loopback interface. Note that Kodi has to be running already when starting the client and playback control is not working until you started playing a file on Kodi.
+When the AirPointr sevice is running, the client registers to the service and gets the Pointer Information over the ethernet loopback interface. Note that Kodi has to be already running when starting the client and playback control is not working until you start playing a media file on Kodi.
 
 ## Gestures and Control Functions
 
