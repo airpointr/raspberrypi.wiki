@@ -13,7 +13,7 @@ The tar unpacks into the /opt directory so everything is in a single place. Nobo
 ```
 $ sudo -s
 # cd /
-# wget https://airpointr.com/pi/latest_release
+# wget https://airpointr.com/pi/latest_release -O airpointr.tbz2
 # tar xvpf airpointr.tbz2
 # /opt/airpointr/setup.sh
 # exit
