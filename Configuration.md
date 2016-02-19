@@ -38,7 +38,7 @@ password=
 udp_enable=true
 udp_port=8980
 udp_bind="0.0.0.0"
-#send UDP discovery packets
+# send UDP discovery packets
 udp_discovery=true
 # if true all pointer events will be sent broadcast
 udp_broadcast=false
