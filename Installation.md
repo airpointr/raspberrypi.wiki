@@ -57,13 +57,13 @@ This will give you a hardware ID for your Raspberry Pi which you will need when 
 
 If you are using a systemd based init (Raspbian Jessie, Arch, RuneAudio, ...) you simply type following command to activate AirPointr on startup.
 
-```bash
+```
 $ sudo systemctl enable airpointr.service
 ```
 
 To start the service now just type
 
-```bash
+```
 $ sudo systemctl start airpointr.service
 ```
 
