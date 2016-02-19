@@ -109,7 +109,7 @@ Once AirPointr is running it's time to test it and set up the camera using the <
 <a name="web" />
 ## Web-interface and gesture preview
 
-AirPointr features a web frontend to allow camera setup and a live-preview of detected gestures.
+AirPointr features a [web frontend](https://github.com/airpointr/raspberrypi/wiki/Web-Interface) to allow camera setup and a live-preview of detected gestures.
 
 To reach the config page you simply point your browser to the Raspberry PI's IP on port 8080 (if it has not been changed in the config file).
 
