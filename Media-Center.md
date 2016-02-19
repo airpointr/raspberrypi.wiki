@@ -1,6 +1,6 @@
 # Remote controlling Kodi with AirPointr
 
-Kodi is an open source media center with a customisable graphical user interface that supports almost any kind of platform. With the AirPointr client you are able to control Kodi remotely with your Raspberry Pi. Running AirPointr and Kodi on the same Raspberry Pi is not recommended, as due to Kodi's extensive GUI the performance of the AirPointr service can be reduced in certain cases. The AirPointr client for Kodi is written in python and can be downloaded [here](https://github.com/airpointr/raspberrypi/tree/master/examples/Python/Kodi).
+Kodi is an open source media center with a customisable graphical user interface that supports almost any kind of platform. With the AirPointr client you are able to control Kodi remotely with your Raspberry Pi. Running AirPointr and Kodi on the same Raspberry Pi is not recommended, as due to Kodi's extensive GUI the performance of the AirPointr service can be reduced in certain cases. The AirPointr client for Kodi, written in python, can be downloaded [here](https://github.com/airpointr/raspberrypi/tree/master/examples/Python/Kodi).
 
 ## Requirements
 
