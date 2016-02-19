@@ -4,7 +4,7 @@
 * <a href="#preview">The browser preview seems to have a low frame-rate</a> 
 * <a href="#timedout">Preview timed out</a>
 * <a href="#library">Library not found</a>
-* <a href="#ENOSP">AirPointr raspberry does not start, outputs error messages</a>
+* <a href="#ENOSP">AirPointr Raspberry does not start, outputs error messages</a>
 
 ***
 
