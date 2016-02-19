@@ -1,36 +1,32 @@
-# Kodi AirPointr Client
+# Remote controlling Kodi with AirPointr
 
-In the standard application the client script is running on the same machine as the AirPointr service and the kodi media-player that should be controlled.
-Generally it is possible to to run these three components on seperate machines, but it works 
-just as well with all three running on the same Raspberry Pi. The python script can be found [here](https://github.com/airpointr/raspberrypi/tree/master/examples/Python/Kodi).
+Kodi is an open source media center with a customisable graphical user interface that supports almost any kind of platform. With the AirPointr client you are able to control Kodi remotely with your Raspberry Pi. Running AirPointr and Kodi on the same Raspberry Pi is not recommended, as due to Kodi's extensive GUI the performance of the AirPointr service can be reduced in certain cases. The AirPointr client for Kodi is written in python and can be downloaded [here](https://github.com/airpointr/raspberrypi/tree/master/examples/Python/Kodi).
 
 ## Requirements
 
-1. Kodi has to be installed on your Raspberry Pi ([How to install Kodi](http://kodi.wiki/view/HOW-TO:Install_Kodi_on_Raspberry_Pi))
-2. You need a display and a keyboard to configure Kodi
-3. The client needs a python interpreter, which is generally already present on your Raspberry Pi
-4. The client script makes use of the python package python-jsonrpc, which has to be installed first:  
+1. Kodi, installed on a platform of your choice ([Kodi Media Center](https://kodi.tv/download/))
+2. access to the Kodi GUI for the basic configuration
+3. The AirPointr client needs a python interpreter, which is generally already present on your Raspberry Pi
+4. The AirPointr client script makes use of the python package python-jsonrpc, which has to be installed first:  
   * We recommend using the python package managment tool pip, for the installation of the additional package  
 -->Documentation and installation guide: https://pip.pypa.io  
   * To install python-jsonrpc with pip just use the command: `sudo pip install python-jsonrpc`
 
 ## Configurating Kodi
 
-The client script makes use of the webserver service of the Kodi mediaplayer. So this service has to be enabled in order to use the client:
+The client script makes use of the webserver service of the Kodi media center. So this service has to be enabled in order to use the client:
 * Over the Kodi GUI:  Settings → Services → Webserver → Allow control of Kodi via HTTP
 
 The Kodi AirPointr Client only controls the very basic functions of Kodi, therefore you have to select the media files that should be played with the Kodi GUI and start the player, before the playback control functions of the script can be used.  
-As both applications AirPointr and Kodi use port 8080 as default for the web interface access, at least one has to be changed in order to run both applications parallel.
 
 
 ## Get the client running
 
-If AirPointr service, Kodi and AirPointr client should run on the same machine, the client script can be used without alterations.
-* Just start the script with the command: 
+Before starting the AirPointr client for Kodi you have to specify the hostname (KODI_HOST) or IP address of the device that runs Kodi and the Kodi webserver port (KODI_PORT) in the python file (kodi_airpointr_client.py). Just follow the instructions given in the file. After changing the python file acccording to your setup, you can run the client on the Raspberry Pi that runs the AirPointr service with the command: 
 <pre>
 python \<path_to_client_script>/kodi_airpointr_client.py
 </pre>
-When the AirPointr sevice is running, the client registers to the service and gets the Pointer Information over the ethernet loopback interface.
+When the AirPointr sevice is running, the client registers to the service and gets the Pointer Information over the ethernet loopback interface. Note that Kodi has to be running already when starting the client and playback control is not working until you started playing a file on Kodi.
 
 ## Gestures and Control Functions
 
