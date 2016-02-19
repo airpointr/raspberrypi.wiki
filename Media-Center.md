@@ -17,6 +17,10 @@ Kodi is an open source media center with a customisable graphical user interface
 The client script makes use of the webserver service of the Kodi media center. So this service has to be enabled in order to use the client:
 * Over the Kodi GUI:  Settings → Services → Webserver → Allow control of Kodi via HTTP
 
+<p align="center">
+  <a href="https://github.com/airpointr/raspberrypi/wiki/Music-Player"><img width="600" alt="Rune Audio UI" src="http://airpointr.github.io/raspberrypi/wiki/runeui.jpg"/></a>
+</p>
+
 The Kodi AirPointr Client only controls the very basic functions of Kodi, therefore you have to select the media files that should be played with the Kodi GUI and start the player, before the playback control functions of the script can be used.  
 
 
