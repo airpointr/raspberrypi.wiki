@@ -5,7 +5,7 @@ Kodi is an open source media center with a customisable graphical user interface
 ## Requirements
 
 1. Kodi, installed on a platform of your choice ([Kodi Media Center](https://kodi.tv/download/))
-2. access to the Kodi GUI for the basic configuration
+2. Access to the Kodi GUI for the basic configuration
 3. The AirPointr client needs a python interpreter, which is generally already present on your Raspberry Pi
 4. The AirPointr client script makes use of the python package python-jsonrpc, which has to be installed first:  
   * We recommend using the python package managment tool pip, for the installation of the additional package  
