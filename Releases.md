@@ -8,4 +8,7 @@ Please see the [installation guide](https://github.com/airpointr/raspberrypi/wik
 
 Get it here: [[https://github.com/airpointr/raspberrypi/releases/tag/v_1.16.0]]
 
-- Initial release of AirPointr Raspberry 
+- Initial release of AirPointr Raspberry
+- Kodi Python example
+- MPD Python example
+- HTML5 Canvas example
