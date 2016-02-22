@@ -9,7 +9,7 @@ Kodi is an open source media center with a customisable graphical user interface
 3. The AirPointr client needs a python interpreter, which is generally already present on your Raspberry Pi
 4. The AirPointr client script makes use of the python package python-jsonrpc, which has to be installed first:  
   * We recommend using the python package managment tool pip, for the installation of the additional package  
--->Documentation and installation guide: https://pip.pypa.io  
+→Documentation and installation guide: https://pip.pypa.io  
   * To install python-jsonrpc with pip just use the command: `sudo pip install python-jsonrpc`
 
 ## Configurating Kodi
