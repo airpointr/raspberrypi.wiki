@@ -31,7 +31,8 @@ The client provides the basic MPD control functions volume control, play, pause,
 For the volume control the [circle gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#1-circle) is used. To change the volume use your hand to draw circles in the viewfield of the camera. After the first circle the volume control is activated and further circle movement leads to a volume change. When the circle is activated you are free to change the direction of your movement, so you can change the volume in both directions. Clockwise movement leads to volume increase and counterclockwise movement to a decrease. (Note that the effective circle direction is affected by the options mirror and flip that can be configured over the [web interface](https://github.com/airpointr/raspberrypi/wiki/Web-Interface#set-up-your-camera))
 
 
-The playback functions are controlled with the [wipe gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#2-wipes) (continous handmovement from left to right or from right to left, over the whole camera viewfield).
+The playback functions there are to gestures that can be used:  
+1. The [wipe gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#2-wipes) (continous handmovement from left to       right or from right to left, over the whole camera viewfield).
 The control works as shown in the following scheme:
 
 ***
@@ -46,6 +47,13 @@ MPD state: Stop, Pause
 MPD state: Play
 * wipe form left to rigth -> playback command: start playing next track
 * wipe form right to left -> playback command: pause playback
+
+2.  The [Smart Circle Gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#4-smart-circle)  
+The four segments of the smart circle trigger the different playback commands:
+* Segment Up/North: Toggle Play/Pause
+* Segment Down/South: Stop
+* Segment Left/West: Previous Track
+* Segment Right/East: Next Track
 
 # Rune Audio
 
