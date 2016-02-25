@@ -21,7 +21,7 @@ As the Airpointr client only controls playback and volume, you have to setup you
 
 If AirPointr service, MPD and client are running on the same Raspberry Pi, the client script can be used without alterations.
 Just start the script with the command:  
-`python \<path_to_client_script>/mpd_airpointr_client.py`  
+`python <path_to_client_script>/mpd_airpointr_client.py`  
 
 When the AirPointr sevice is running, the client registers to the service and gets the Pointer Information over the ethernet loopback interface.
 
