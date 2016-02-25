@@ -56,6 +56,8 @@ The four segments of the smart circle trigger the different playback commands:
 * Segment Left/West: Previous Track
 * Segment Right/East: Next Track
 
+To use the Smart Circle Gesture for the playback control, use the client named "mpd_airpointr_client_smartcircle.py".
+
 # Rune Audio
 
 With Rune Audio you can turn your Raspberry Pi into a headless network audio player with a shiny and easy to use web interface. With AirPointr you can add gesture control for the basic control functions playback control and volume control.
