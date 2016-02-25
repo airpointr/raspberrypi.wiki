@@ -32,27 +32,29 @@ For the volume control the [circle gesture](https://github.com/airpointr/raspber
 
 
 The playback functions there are to gestures that can be used:  
-### 1. Control with the [wipe gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#2-wipes) (continous handmovement from left to         right or from right to left, over the whole camera viewfield).
-  The control works as shown in the following scheme:
+### 1. Control with the [wipe gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#2-wipes)
 
-  ***
+The control works as shown in the following scheme:
 
-  MPD state: Stop, Pause
-  * wipe form left to rigth -> playback command: start playing
-  * wipe form right to left -> playback command: start playing previous track
+***
 
-  ***
+MPD state: Stop, Pause
+* wipe form left to rigth -> playback command: start playing
+* wipe form right to left -> playback command: start playing previous track
 
-  MPD state: Play
-  * wipe form left to rigth -> playback command: start playing next track
-  * wipe form right to left -> playback command: pause playback  
+***
+
+MPD state: Play
+* wipe form left to rigth -> playback command: start playing next track
+* wipe form right to left -> playback command: pause playback  
   
-### 2.  Control with the [Smart Circle Gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#4-smart-circle)  
-  The four segments of the smart circle trigger the different playback commands:
-  * Segment Up/North: Toggle Play/Pause
-  * Segment Down/South: Stop
-  * Segment Left/West: Previous Track
-  * Segment Right/East: Next Track
+### 2.  Control with the [Smart Circle Gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#4-smart-circle)
+  
+The four segments of the smart circle trigger the different playback commands:
+* Segment Up/North: Toggle Play/Pause
+* Segment Down/South: Stop
+* Segment Left/West: Previous Track
+* Segment Right/East: Next Track
 
 # Rune Audio
 
