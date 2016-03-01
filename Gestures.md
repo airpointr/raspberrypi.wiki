@@ -23,3 +23,13 @@ The AirPointr service recognizes the position of a moving hand and exports the p
 </p>
 
 Additionally to the pointer coordinates there are the two output variables "active" and "moving" that reflect the current pointer status. The definition of these variables can be found [here](https://github.com/airpointr/raspberrypi/wiki/API#pointer-messages).
+
+## 4. Smart Circle
+
+The smart circle is triggered by a circular hand movement like the normal circle.  
+
+<p align="center">
+  <img width="500" alt="Pointer" src="http://airpointr.github.io/raspberrypi/wiki/smart_circle_with_preview.gif"/>
+</p>
+
+The smart circle gesture adds the possibility to distinctly select one of four segments by the way the hand quits the circular movement. The segment is selected if you move your hand from the desired segment through the middle of the drawn circle. No selection is made if you quit your movement staying outside the circle.
