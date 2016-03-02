@@ -6,7 +6,9 @@ With the help of the preview function you are able to monitor and adjust the cam
 
 <p align="center">
 <img width="500" alt="Camera Preview" src="http://airpointr.github.io/raspberrypi/wiki/screenshot_camera_preview.png"/></a>
-</p>
+</p>  
+
+The camera image preview is not a video stream of the camera, therefore the refresh rate of the image is relatively low. This is not a bug, but it is intended to be like that, as the camera should not be used as streaming device with AirPointr. The provided camera image is only meant as feedback to help with the positioning of the camera.
 
 #### Preview timeout
 To protect your privacy AirPointr incorporates a timeout timer that will disable the live preview after a certain
