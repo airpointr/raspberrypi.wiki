@@ -27,7 +27,7 @@ The Kodi AirPointr Client only controls the very basic functions of Kodi, theref
 
 ## Get the client running
 
-Before starting the AirPointr client for Kodi you have to specify the hostname (KODI_HOST) or IP address of the device that runs Kodi and the Kodi webserver port (KODI_PORT) in the python file (kodi_airpointr_client.py). Just follow the instructions given in the file. After changing the python file acccording to your setup, you can run the client on the Raspberry Pi that runs the AirPointr service with the command: 
+Before starting the AirPointr client for Kodi you have to specify the hostname or IP address (KODI_HOST) of the device that runs Kodi and the Kodi webserver port (KODI_PORT) in the python file (kodi_airpointr_client.py). Just follow the instructions given in the file. After changing the python file acccording to your setup, you can run the client on the Raspberry Pi that runs the AirPointr service with the command: 
 <pre>
 python \<path_to_client_script\>/kodi_airpointr_client.py
 </pre>
