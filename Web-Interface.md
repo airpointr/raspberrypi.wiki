@@ -1,6 +1,8 @@
 ## Preview
 The camera image and gesture preview is the main feature of the AirPointr Web Interface. The preview shows the exact camera viewfield that is processed for the gesture recognition. It is essentially intended to help setting up the camera and to showcase the different features. 
 
+**Please note that the preview shows a black-and-white image (even when a color camera is used) at a slow refresh-rate.**
+
 #### Set up your camera
 With the help of the preview function you are able to monitor and adjust the camera angle. With the additional control elements zoom, mirror and flip you have the freedom to adapt the camera perspective for any possible use case.
 
