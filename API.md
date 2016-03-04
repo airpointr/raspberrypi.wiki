@@ -119,6 +119,13 @@ Each of the segments correspond to 1/8 of the circle. Segment numbers increase c
 		"rotation": 1,
 		"turns": 0,
 		"segment": 0
+	        "smart": {
+			"enabled": true,
+			"segment": 3,
+			"actionSegment": 3,
+			"actionSelect": true,
+			"actionLeft": false,
+	        },
 	},
 	"license": "licensed"
 }
