@@ -55,7 +55,7 @@ To use the Wipe Gesture for the playback control, run the client named "mpd_airp
 
 #### 2. Control with the [Smart Circle Gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#4-smart-circle)
 
-In this case the first turn after the activation circle is used for the playback control. The volume control is activated after two additional turns after the activation. In the beginning it may be necessary to control your hand movement in the gesture preview of the web interface to correctly trigger the desired action. After a while you should be able to control the actions without the visual feedback.
+In this case the first turn after the activation circle is used for the playback control. The volume control is activated after two additional turns after the activation. In the beginning it may be necessary to check your hand movement in the gesture preview of the web interface to correctly trigger the desired action. After a while you should be able to control the actions without the visual feedback.
   
 The four segments of the smart circle trigger the different playback commands:
 * Segment Up/North: Toggle Play/Pause
