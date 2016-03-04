@@ -39,7 +39,10 @@ The client provides the basic Kodi control functions volume control and plaback 
 For the volume control the [circle gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#1-circle) is used. To change the volume use your hand to draw circles in the viewfield of the camera. After the first circle the volume control is activated and further circle movement leads to a volume change. When the circle is activated you are free to change the direction of your movement, so you can adjust the volume in both directions. Clockwise movement leads to volume increase and counterclockwise movement to a decrease.
 
 
-The playback functions are controlled with the [wipe gesture](https://github.com/airpointr/RaspberryPi/wiki/Gestures#2-wipes) .
+For the playback functions there are two gestures that can be used:  
+
+#### 1. Control with the [wipe gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#2-wipes)  
+
 The control works as shown in the following scheme:
 
 ***
@@ -52,4 +55,18 @@ Playback state: Pause
 
 Playback state: Play
 * wipe form left to rigth -> playback command: start playing next track
-* wipe form right to left -> playback command: pause playback
+* wipe form right to left -> playback command: pause playback 
+
+To use the Wipe Gesture for the playback control, run the client named "kodi_airpointr_client.py".
+
+#### 2. Control with the [Smart Circle Gesture](https://github.com/airpointr/raspberrypi/wiki/Gestures#4-smart-circle)
+
+In this case the first turn after the activation circle is used for the playback control. The volume control is activated after two additional turns after the activation. In the beginning it may be necessary to check your hand movement in the gesture preview of the web interface to correctly trigger the desired action. After a while you should be able to control the actions without the visual feedback.
+  
+The four segments of the smart circle trigger the different playback commands:
+* Segment Up/North: Toggle Play/Pause
+* Segment Down/South: Stop
+* Segment Left/West: Previous Track
+* Segment Right/East: Next Track
+
+To use the Smart Circle Gesture for the playback control, run the client named "kodi_airpointr_client_smartcircle.py".
