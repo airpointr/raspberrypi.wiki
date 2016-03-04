@@ -91,6 +91,12 @@ On every update of the pointer application the server sends a UDP message to eve
   * **rotation:**  \<int\> -1: clockwise, 0: no movement, 1: ccw
   * **turns:**     \<int\> number of turn accumulated, <0 clockwise, >0 counter-clockwise
   * **segment:**   \<int\> [0..7], (description below)
+  * **smart:**
+    * **enabled:** \<boolean\> true if smart circle is enabled
+    * **segment:**   \<int\> [0..3], up/north = 0, right/east = 1, down/south = 2, left/west = 3
+    * **actionSegment:** \<int\> [0..3], segment that was active when the action select/left was triggered
+    * **actionSelect:** \<boolean\> true if action select was triggered
+    * **actionLeft:** \<boolean\> true if action left was triggered
 * **license:** \<string\> "licensed", "demo" or "invalid"
 
 **Segments**
