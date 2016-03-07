@@ -39,4 +39,4 @@ The smart circle gesture adds the possibility to distinctly select one of four s
   <img width="420" alt="Pointer" src="http://airpointr.github.io/raspberrypi/wiki/explanation_sc_left.png"/>
 </p>
 
-All areas are positioned and scaled relative to the center and the radius of the initial activating circle. 
+All areas are positioned realtive to the center of the circular movement and scaled relative the radius of the initial activating circle. 
