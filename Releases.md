@@ -4,6 +4,13 @@ By downloading or using “AirPointr Raspberry” you agree to the [EULA](https:
 
 Please see the [installation guide](https://github.com/airpointr/raspberrypi/wiki/Installation) how to install AirPointr Raspberry on your system.
 
+
+## Version 1.16.0 - 4. March 2016
+
+Get it here: [[https://github.com/airpointr/raspberrypi/releases/tag/v_1.17.0]]
+
+- New Feature "Smart Circle"
+
 ## Version 1.16.0 - 18. February 2016
 
 Get it here: [[https://github.com/airpointr/raspberrypi/releases/tag/v_1.16.0]]
