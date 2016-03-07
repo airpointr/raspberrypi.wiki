@@ -35,8 +35,8 @@ The smart circle is triggered by a circular hand movement like the normal circle
 The smart circle gesture adds the possibility to distinctly select one of four segments by the way the hand quits the circular movement. The segment is selected if you move your hand from the desired segment through the middle of the initially drawn circle. Dependent on the center and the radius of the activating circle movement, the three areas smart circle area, center area and outer area are defined. The smart circle area lays between the inner circle and the outer circle (see image below), the center area is bounded by the inner circle and the outer area lays beyond the outer area. The smart circle stays active as long as the pointer stays active inside the smart circle area. When the pointer leaves the smart circle area and enters the center area, the action "select" is triggered. This action deactivates the smart circle and the output variable "actionSegment" reflects the segment that was active when the last action happened. Leaving the smart circle area towards the outer area triggers the action "left" and also deactivates the smart circle. Again the variable "actionSegment" is updated once the action happens. No selection is made if you quit your movement staying inside the smart circle area.
 
 <p align="center" style="display: inline-block;">
-  <img width="450" alt="Pointer" src="http://airpointr.github.io/raspberrypi/wiki/explanation_sc_select.png"/>
-  <img width="450" alt="Pointer" src="http://airpointr.github.io/raspberrypi/wiki/explanation_sc_left.png"/>
+  <img width="420" alt="Pointer" src="http://airpointr.github.io/raspberrypi/wiki/explanation_sc_select.png"/>
+  <img width="420" alt="Pointer" src="http://airpointr.github.io/raspberrypi/wiki/explanation_sc_left.png"/>
 </p>
 
 All areas are positioned and scaled relative to the center and the radius of the initial activating circle. 
