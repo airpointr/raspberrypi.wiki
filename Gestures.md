@@ -1,5 +1,6 @@
 Currently the AirPointr service recognizes the following gestures:
 
+<a name="circle" />
 ## 1. Circle
 The circle gesture is triggered by a circular hand movement.  
 <p align="center">
@@ -7,6 +8,7 @@ The circle gesture is triggered by a circular hand movement.
 </p>  
 Once the hand movement has completed a full circle, the gesture is active and the circle specific output variables become valid. All output variables are based on the center of the initial circle that activated the gesture, so you are free to draw your circles anywhere in the viewfield of the camera. A detailed explanation of the circle variables can be found [here](https://github.com/airpointr/raspberrypi/wiki/API#pointer-messages). The volume control of a device is a typical use cases for the circle gesture. You can check our application examples ([Music Player](https://github.com/airpointr/raspberrypi/wiki/Music-Player) and [Media Player](https://github.com/airpointr/raspberrypi/wiki/Media-Center)) to learn how to use this gesture.
 
+<a name="wipes" />
 ## 2. Wipes
 The wipe gesture is triggered by a continuous horizontal hand movement that covers a major part of the cameras viewfield. The ouput differentiates between a left wipe and a right wipe. This information is reflected in the pointer message as described [here](https://github.com/airpointr/raspberrypi/wiki/API#message).
 <p align="center">
@@ -15,6 +17,7 @@ The wipe gesture is triggered by a continuous horizontal hand movement that cove
 
 The recognition of the wipe gesture is dependent on the selected camera zoomfactor. With zoomfactor 1 wipes can be triggered in a camera distance from 10cm to about 1 meter. With an increased zoomfactor, wipes can be performed in a greater distance. But due to the reduced viewfield of the camera, you have to take the camera orientation into account.
 
+<a name="pointer" />
 ## 3. Pointer
 The AirPointr service recognizes the position of a moving hand and exports the position coordinates with respect to the viewfield of the camera. These coordinates can be used for any kind of pointer based user interface.  
 
@@ -24,6 +27,7 @@ The AirPointr service recognizes the position of a moving hand and exports the p
 
 Additionally to the pointer coordinates there are the two output variables "active" and "moving" that reflect the current pointer status. The definition of these variables can be found [here](https://github.com/airpointr/raspberrypi/wiki/API#pointer-messages).
 
+<a name="smart" />
 ## 4. Smart Circle
 
 The smart circle is triggered by a circular hand movement like the normal circle.  
