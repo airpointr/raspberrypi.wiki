@@ -9,7 +9,7 @@ Please see the [installation guide](https://github.com/airpointr/raspberrypi/wik
 
 Get it here: [[https://github.com/airpointr/raspberrypi/releases/tag/v_1.17.0]]
 
-- New Feature ["Smart Circle"](../Gestures#4-smart-circle)
+- New Feature ["Smart Circle"](../Gestures#smart)
 
 ## Version 1.16.0 - 18. February 2016
 
