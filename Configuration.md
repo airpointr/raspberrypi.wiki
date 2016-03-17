@@ -20,7 +20,6 @@ flip=false
 # preview timeout in seconds, -1 means endless preview in the webbrowser, 0 means o preview
 # time is counted from system boot (aka uptime)
 preview_timeout=3600
-
 # turn smart-circle on or off (overrides config made on the website)
 smart_circle=true
 
