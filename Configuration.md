@@ -21,6 +21,9 @@ flip=false
 # time is counted from system boot (aka uptime)
 preview_timeout=3600
 
+# turn smart-circle on or off (overrides config made on the website)
+smart_circle=true
+
 # Embedded web server
 [httpserver]
 # listen port
