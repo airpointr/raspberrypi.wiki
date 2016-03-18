@@ -22,6 +22,8 @@ flip=false
 preview_timeout=3600
 # turn smart-circle on or off (overrides config made on the website)
 smart_circle=true
+# robust mode
+robust_mode=false
 
 # Embedded web server
 [httpserver]
