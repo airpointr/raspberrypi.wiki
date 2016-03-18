@@ -66,11 +66,11 @@ The four segments of the smart circle trigger the different playback commands:
 To use the Smart Circle Gesture for the playback control, run the client named "mpd_airpointr_client_smartcircle.py".
 
 
-# Rune Audio
+# RuneAudio
 
-With Rune Audio you can turn your Raspberry Pi into a headless network audio player with a shiny and easy to use web interface. With AirPointr you can add gesture control for the basic control functions playback control and volume control.
+With RuneAudio you can turn your Raspberry Pi into a headless network audio player with a shiny and easy to use web interface. With AirPointr you can add gesture control for the basic control functions playback control and volume control.
 
-To get Rune Audio running on your Raspberry Pi, visit [Rune Audio (Quick Start)](http://www.runeaudio.com/documentation/quick-start/quick-start-guide/) and follow the instructions for the installation and configuration.
+To get RuneAudio running on your Raspberry Pi, visit [RuneAudio (Quick Start)](http://www.runeaudio.com/documentation/quick-start/quick-start-guide/) and follow the instructions for the installation and configuration.
 
-Once you got a running Rune Audio System, you only have to install AirPointr on the Rune Audio system ([Installation Guide](https://github.com/airpointr/RaspberryPi/wiki/Installation)) and run the MPD AirPointr Client as described above.
-Rune Audio uses MPD (Music Player Deamon) for playing audio files, so by giving control inputs to MPD we automatically have the control over Rune Audio playback and volume.
+Once you got a running RuneAudio System, you only have to install AirPointr on the RuneAudio system ([Installation Guide](https://github.com/airpointr/RaspberryPi/wiki/Installation)) and run the MPD AirPointr Client as described above.
+RuneAudio uses MPD (Music Player Deamon) for playing audio files, so by giving control inputs to MPD we automatically have the control over RuneAudio playback and volume.
