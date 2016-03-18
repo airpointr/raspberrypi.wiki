@@ -7,7 +7,7 @@ The runtime modified config file is located in **/var/lib/airpointr.conf**.
 The config file in /etc always takes precedence over the file in /var/lib.
 Furthermore the settings made in /etc/airpointr.conf will get cached in /var/lib/. This meany that anything that was changed from default in /etc will persist in /var/lib (and must be removed from both files to restore to defaults).
 
-## Documentation of some of the not-so-obvious config options
+# Documentation of some of the not-so-obvious config options
 
 ### robust mode
 The "robust mode" offers improved tracking and better slow-motion performance a the cost of slightly higher CPU usage. It may also eliminate some issues with false detection of motion.
