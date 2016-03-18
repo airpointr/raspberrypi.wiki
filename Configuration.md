@@ -1,20 +1,27 @@
 AirPointr Raspberry offers several configuration options. While some parameters may be changed during runtime using the web frontend others are only accessible through the configuration file.
-
 Below we provide you with an annotated config file with default settings that could be placed in **/etc/airpointr.conf**.
+
+### Config file locations and precedence
+
+The main configuration file is located in **/etc/airpointr.conf**
+This file is used as a global settings file that is never modified in normal operation.
+Only exception is while setting the license key where the relevant section is added to this file (you must be root to do so).
 
 The runtime modified config file is located in **/var/lib/airpointr.conf**.
 
 The config file in /etc always takes precedence over the file in /var/lib.
-Furthermore the settings made in /etc/airpointr.conf will get cached in /var/lib/. This meany that anything that was changed from default in /etc will persist in /var/lib (and must be removed from both files to restore to defaults).
+Furthermore most of the settings made in /etc/airpointr.conf will get cached in /var/lib/. This means that anything that was changed from default in /etc will persist in /var/lib (and must be removed from both files to restore to defaults).
 
-# Documentation of some of the not-so-obvious config options
+While most of the settings in the configuration files should be quite self explanatory some may need a bit of a description:
 
-### robust mode
+#### Robust Mode
 The "robust mode" offers improved tracking and better slow-motion performance a the cost of slightly higher CPU usage. It may also eliminate some issues with false detection of motion.
+It can be enabled by adding robust_mode=true to the [airpointr] section of the configuration.
 
-### Smart Circle
+#### Smart Circle
 The smart circle gesture adds the possibility to distinctly select one of four segments by the way the hand quits the circular movement. See ["Smart Circle"](Gestures#smart) for more details.
 
+### Example config file
 ```ini
 # Basic camera parameters
 [camera]
