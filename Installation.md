@@ -115,6 +115,7 @@ To reach the config page you simply point your browser to the Raspberry PI's IP 
 
 So if your Pi has the IP address 192.168.0.22 open the URL http://192.168.0.22:8080 in your favorite browser.
 
+<a name="install_license" />
 ## Installing your license file
 
 After your license has been sent to you via e-mail you have to install it. Copy the airpointr.lic file to your Raspberry Pi and issue the following command on the console
