@@ -4,6 +4,7 @@
 * [Installation](https://github.com/airpointr/raspberrypi/wiki/Installation)
   * [Hardware ID](https://github.com/airpointr/raspberrypi/wiki/HardwareID)
   * [Configuration](https://github.com/airpointr/raspberrypi/wiki/Configuration)
+  * [Install License](https://github.com/airpointr/raspberrypi/wiki/Installation#install_license)
 * [Web Interface] (https://github.com/airpointr/raspberrypi/wiki/Web-Interface)
 * [Supported Gestures](https://github.com/airpointr/raspberrypi/wiki/Gestures)
 * [API](https://github.com/airpointr/raspberrypi/wiki/API)
