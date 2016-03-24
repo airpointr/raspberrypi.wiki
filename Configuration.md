@@ -18,6 +18,9 @@ While most of the settings in the configuration files should be quite self expla
 The "robust mode" offers improved tracking and better slow-motion performance a the cost of slightly higher CPU usage. It may also eliminate some issues with false detection of motion.
 It can be enabled by adding robust_mode=true to the [airpointr] section of the configuration.
 
+#### Sensitive Swipes
+By adding sensitive_swipes=true to the [airpointr] section of the config file you can significantly increase the detection sensitivity for swipes.
+
 #### Smart Circle
 The smart circle gesture adds the possibility to distinctly select one of four segments by the way the hand quits the circular movement. See ["Smart Circle"](Gestures#smart) for more details.
 
@@ -34,10 +37,16 @@ flip=false
 # preview timeout in seconds, -1 means endless preview in the webbrowser, 0 means o preview
 # time is counted from system boot (aka uptime)
 preview_timeout=3600
+
 # turn smart-circle on or off (overrides config made on the website)
 smart_circle=true
+
 # robust mode
 robust_mode=false
+
+# more sensitive wipe detection
+sensitive_swipes=true
+
 
 # Embedded web server
 [httpserver]
