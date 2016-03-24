@@ -4,6 +4,13 @@ By downloading or using “AirPointr Raspberry” you agree to the [EULA](https:
 
 Please see the [installation guide](https://github.com/airpointr/raspberrypi/wiki/Installation) how to install AirPointr Raspberry on your system.
 
+## Version 1.19.0 - 24. March 2016
+
+Get it here: [[https://github.com/airpointr/raspberrypi/releases/tag/v_1.19.0]]
+
+- New more sensitive swipe detection available
+
+
 ## Version 1.18.0 - 18. March 2016
 
 Get it here: [[https://github.com/airpointr/raspberrypi/releases/tag/v_1.18.0]]
