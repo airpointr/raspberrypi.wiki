@@ -36,7 +36,7 @@ AirPointr Raspberry requires a Raspberry Pi 2 or 3 with a Camera Module. This [H
   <img width="500" alt="Raspberry Pi Camera NOIR" src="http://airpointr.github.io/raspberrypi/wiki/pi-noir-camera-module.png"/>
 </p>
 
-- A [USB power supply](https://www.raspberrypi.org/products/universal-power-supply/), [Micro SD card](http://thepihut.com/collections/raspberry-pi-sd-cards-and-adapters) and an optional [Wifi USB adapter](https://www.raspberrypi.org/products/usb-wifi-dongle/)
+- An [USB power supply](https://www.raspberrypi.org/products/universal-power-supply/), [Micro SD card](http://thepihut.com/collections/raspberry-pi-sd-cards-and-adapters) and an optional [Wifi USB adapter](https://www.raspberrypi.org/products/usb-wifi-dongle/)
 
 
 <sub>* Raspberry Pi Foundation images released under <a href="https://www.raspberrypi.org/creative-commons/">CC BY-SA</a></sub>
